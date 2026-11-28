@@ -1,328 +1,404 @@
 {
-  "generated": "2026-11-28T13:51:47.517Z",
+  "generated": "2026-11-28T21:30:41.018Z",
   "windowHours": 2,
   "channels": {
     "NPO 1": [
       {
-        "title": "Keuringsdienst van waarde",
-        "start": "2026-11-28T13:30:00.000Z",
-        "end": "2026-11-28T14:05:00.000Z"
+        "title": "Studio sport voetbal",
+        "start": "2026-11-28T21:30:00.000Z",
+        "end": "2026-11-28T22:10:00.000Z"
       },
       {
-        "title": "Boer zoekt vrouw",
-        "start": "2026-11-28T14:05:00.000Z",
-        "end": "2026-11-28T14:15:00.000Z"
+        "title": "NOS Journaal",
+        "start": "2026-11-28T22:10:00.000Z",
+        "end": "2026-11-28T22:15:00.000Z"
       },
       {
-        "title": "Wat speelt er",
-        "start": "2026-11-28T14:15:00.000Z",
-        "end": "2026-11-28T15:00:00.000Z"
+        "title": "Studio sport",
+        "start": "2026-11-28T22:15:00.000Z",
+        "end": "2026-11-28T22:30:00.000Z"
       },
       {
-        "title": "Heel Holland bakt",
-        "start": "2026-11-28T15:00:00.000Z",
-        "end": "2026-11-28T15:05:00.000Z"
+        "title": "Ivo op zondag",
+        "start": "2026-11-28T22:30:00.000Z",
+        "end": "2026-11-28T22:40:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-11-28T22:40:00.000Z",
+        "end": "2026-11-28T22:50:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-11-28T22:50:00.000Z",
+        "end": "2026-11-28T23:00:00.000Z"
       },
       {
         "title": "The connection",
-        "start": "2026-11-28T15:05:00.000Z",
-        "end": "2026-11-28T16:00:00.000Z"
+        "start": "2026-11-28T23:00:00.000Z",
+        "end": "2026-11-28T23:05:00.000Z"
+      },
+      {
+        "title": "Carrie op vrijdag",
+        "start": "2026-11-28T23:05:00.000Z",
+        "end": "2026-11-28T23:25:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-11-28T23:25:00.000Z",
+        "end": "2026-11-28T23:45:00.000Z"
       }
     ],
     "NPO 2": [
       {
-        "title": "De geknipte gast",
-        "start": "2026-11-28T13:40:00.000Z",
-        "end": "2026-11-28T14:20:00.000Z"
+        "title": "Nieuwsuur",
+        "start": "2026-11-28T21:00:00.000Z",
+        "end": "2026-11-28T21:40:00.000Z"
       },
       {
-        "title": "De Joodse wereld",
-        "start": "2026-11-28T14:20:00.000Z",
-        "end": "2026-11-28T14:30:00.000Z"
+        "title": "NPO Doc: Onze strijd",
+        "start": "2026-11-28T21:40:00.000Z",
+        "end": "2026-11-28T22:15:00.000Z"
       },
       {
-        "title": "Fryslân dok",
-        "start": "2026-11-28T14:30:00.000Z",
-        "end": "2026-11-28T15:00:00.000Z"
+        "title": "Secret service",
+        "start": "2026-11-28T22:15:00.000Z",
+        "end": "2026-11-28T22:40:00.000Z"
       },
       {
-        "title": "Pauscast",
-        "start": "2026-11-28T15:00:00.000Z",
-        "end": "2026-11-28T15:25:00.000Z"
+        "title": "Podium klassiek masterclass",
+        "start": "2026-11-28T22:40:00.000Z",
+        "end": "2026-11-28T22:50:00.000Z"
       },
       {
-        "title": "Iedereen verlicht",
-        "start": "2026-11-28T15:25:00.000Z",
-        "end": "2026-11-28T15:30:00.000Z"
+        "title": "Bergerac",
+        "start": "2026-11-28T22:50:00.000Z",
+        "end": "2026-11-28T23:00:00.000Z"
       },
       {
-        "title": "De verwondering",
-        "start": "2026-11-28T15:30:00.000Z",
-        "end": "2026-11-28T15:50:00.000Z"
+        "title": "De nachtzoen",
+        "start": "2026-11-28T23:00:00.000Z",
+        "end": "2026-11-28T23:10:00.000Z"
       },
       {
-        "title": "Socutera",
-        "start": "2026-11-28T15:50:00.000Z",
-        "end": "2026-11-28T16:00:00.000Z"
+        "title": "Nieuwsuur",
+        "start": "2026-11-28T23:10:00.000Z",
+        "end": "2026-11-28T23:45:00.000Z"
       }
     ],
     "NPO 3": [
       {
-        "title": "Brugklas marathon",
-        "start": "2026-11-28T13:45:00.000Z",
-        "end": "2026-11-28T13:55:00.000Z"
+        "title": "The Garden of Earthly Delights\n                        Drama",
+        "start": "2026-11-28T21:10:00.000Z",
+        "end": "2026-11-28T22:00:00.000Z"
       },
       {
-        "title": "Het sinterklaasjournaal",
-        "start": "2026-11-28T13:55:00.000Z",
-        "end": "2026-11-28T14:05:00.000Z"
+        "title": "Push",
+        "start": "2026-11-28T22:00:00.000Z",
+        "end": "2026-11-28T22:30:00.000Z"
       },
       {
-        "title": "Het sinterklaasjournaal",
-        "start": "2026-11-28T14:05:00.000Z",
-        "end": "2026-11-28T14:15:00.000Z"
+        "title": "Push",
+        "start": "2026-11-28T22:30:00.000Z",
+        "end": "2026-11-28T22:35:00.000Z"
       },
       {
-        "title": "Het sinterklaasjournaal",
-        "start": "2026-11-28T14:15:00.000Z",
-        "end": "2026-11-28T14:30:00.000Z"
+        "title": "Jamali Maddix: Follow the leader",
+        "start": "2026-11-28T22:35:00.000Z",
+        "end": "2026-11-28T23:15:00.000Z"
       },
       {
-        "title": "Zappbios: Mees Kees op kamp\n                        Jeugd",
-        "start": "2026-11-28T14:30:00.000Z",
-        "end": "2026-11-28T14:35:00.000Z"
+        "title": "Studio sport",
+        "start": "2026-11-28T23:15:00.000Z",
+        "end": "2026-11-28T23:25:00.000Z"
       },
       {
-        "title": "ZappBios: De club van lelijke kinderen\n                        Jeugd",
-        "start": "2026-11-28T14:35:00.000Z",
-        "end": "2026-11-28T15:40:00.000Z"
-      },
-      {
-        "title": "Klaas kan alles kort",
-        "start": "2026-11-28T15:40:00.000Z",
-        "end": "2026-11-28T16:00:00.000Z"
+        "title": "Danny en de blikjesjagers",
+        "start": "2026-11-28T23:25:00.000Z",
+        "end": "2026-11-29T00:05:00.000Z"
       }
     ],
     "RTL 4": [
       {
-        "title": "De cruise familie",
-        "start": "2026-11-28T13:27:00.000Z",
-        "end": "2026-11-28T13:57:00.000Z"
+        "title": "Bureau Groningen",
+        "start": "2026-11-28T21:20:00.000Z",
+        "end": "2026-11-28T21:36:00.000Z"
       },
       {
-        "title": "Nederland ontdekt",
-        "start": "2026-11-28T13:57:00.000Z",
-        "end": "2026-11-28T14:00:00.000Z"
+        "title": "Nederlands domste",
+        "start": "2026-11-28T21:36:00.000Z",
+        "end": "2026-11-28T22:16:00.000Z"
       },
       {
-        "title": "Op naar de top",
-        "start": "2026-11-28T14:00:00.000Z",
-        "end": "2026-11-28T14:28:00.000Z"
+        "title": "Renze",
+        "start": "2026-11-28T22:16:00.000Z",
+        "end": "2026-11-28T22:29:00.000Z"
       },
       {
-        "title": "Helden van Zuid-Afrika",
-        "start": "2026-11-28T14:28:00.000Z",
-        "end": "2026-11-28T14:30:00.000Z"
+        "title": "RTL Nieuws",
+        "start": "2026-11-28T22:29:00.000Z",
+        "end": "2026-11-28T22:31:00.000Z"
       },
       {
-        "title": "Huis gezocht",
-        "start": "2026-11-28T14:30:00.000Z",
-        "end": "2026-11-28T14:57:00.000Z"
+        "title": "RTL Nieuws",
+        "start": "2026-11-28T22:31:00.000Z",
+        "end": "2026-11-28T22:39:00.000Z"
       },
       {
-        "title": "Ambassadeur voor 1 dag",
-        "start": "2026-11-28T14:57:00.000Z",
-        "end": "2026-11-28T14:59:00.000Z"
+        "title": "RTL Weer",
+        "start": "2026-11-28T22:39:00.000Z",
+        "end": "2026-11-28T22:41:00.000Z"
       },
       {
-        "title": "Theatertijd",
-        "start": "2026-11-28T14:59:00.000Z",
-        "end": "2026-11-28T15:27:00.000Z"
+        "title": "RTL Weer",
+        "start": "2026-11-28T22:41:00.000Z",
+        "end": "2026-11-28T22:43:00.000Z"
       },
       {
-        "title": "Club RondReizen",
-        "start": "2026-11-28T15:27:00.000Z",
-        "end": "2026-11-28T15:29:00.000Z"
+        "title": "Nederlands domste",
+        "start": "2026-11-28T22:43:00.000Z",
+        "end": "2026-11-28T22:45:00.000Z"
       },
       {
-        "title": "De cruise familie",
-        "start": "2026-11-28T15:29:00.000Z",
-        "end": "2026-11-28T15:58:00.000Z"
+        "title": "Bureau Groningen",
+        "start": "2026-11-28T22:45:00.000Z",
+        "end": "2026-11-28T23:00:00.000Z"
+      },
+      {
+        "title": "RTL Boulevard",
+        "start": "2026-11-28T23:00:00.000Z",
+        "end": "2026-11-28T23:01:00.000Z"
+      },
+      {
+        "title": "RTL Boulevard",
+        "start": "2026-11-28T23:01:00.000Z",
+        "end": "2026-11-28T23:14:00.000Z"
+      },
+      {
+        "title": "RTL Boulevard",
+        "start": "2026-11-28T23:14:00.000Z",
+        "end": "2026-11-28T23:52:00.000Z"
       }
     ],
     "RTL 5": [
       {
-        "title": "Teleshop 5: Tommy teleshopping",
-        "start": "2026-11-28T13:28:00.000Z",
-        "end": "2026-11-28T14:26:00.000Z"
+        "title": "Politie in actie UK",
+        "start": "2026-11-28T21:06:00.000Z",
+        "end": "2026-11-28T21:58:00.000Z"
       },
       {
-        "title": "Teleshop 5: Tommy teleshopping",
-        "start": "2026-11-28T14:26:00.000Z",
-        "end": "2026-11-28T15:36:00.000Z"
+        "title": "Scheveningen: Dag & nacht",
+        "start": "2026-11-28T21:58:00.000Z",
+        "end": "2026-11-28T22:05:00.000Z"
+      },
+      {
+        "title": "Politie in actie UK",
+        "start": "2026-11-28T22:05:00.000Z",
+        "end": "2026-11-28T22:22:00.000Z"
+      },
+      {
+        "title": "24 uur in de ER",
+        "start": "2026-11-28T22:22:00.000Z",
+        "end": "2026-11-28T23:03:00.000Z"
       },
       {
         "title": "Stop! Politie UK",
-        "start": "2026-11-28T15:36:00.000Z",
-        "end": "2026-11-28T16:15:00.000Z"
+        "start": "2026-11-28T23:03:00.000Z",
+        "end": "2026-11-28T23:25:00.000Z"
+      },
+      {
+        "title": "Stop! Politie UK",
+        "start": "2026-11-28T23:25:00.000Z",
+        "end": "2026-11-28T23:29:00.000Z"
+      },
+      {
+        "title": "Stop! Politie UK",
+        "start": "2026-11-28T23:29:00.000Z",
+        "end": "2026-11-29T00:09:00.000Z"
       }
     ],
     "RTL 7": [
       {
-        "title": "Idioten op de weg",
-        "start": "2026-11-28T13:32:00.000Z",
-        "end": "2026-11-28T13:52:00.000Z"
+        "title": "The Heat\n                        Actiekomedie",
+        "start": "2026-11-28T19:27:00.000Z",
+        "end": "2026-11-28T21:40:00.000Z"
       },
       {
-        "title": "Idioten op de weg",
-        "start": "2026-11-28T13:52:00.000Z",
-        "end": "2026-11-28T14:02:00.000Z"
+        "title": "The Beekeeper\n                        Actie",
+        "start": "2026-11-28T21:40:00.000Z",
+        "end": "2026-11-28T21:52:00.000Z"
       },
       {
-        "title": "Idioten op de weg",
-        "start": "2026-11-28T14:02:00.000Z",
-        "end": "2026-11-28T14:22:00.000Z"
+        "title": "Charlie's Angels: Full Throttle\n                        Actiekomedie",
+        "start": "2026-11-28T21:52:00.000Z",
+        "end": "2026-11-28T21:54:00.000Z"
       },
       {
-        "title": "Idioten op de weg",
-        "start": "2026-11-28T14:22:00.000Z",
-        "end": "2026-11-28T14:33:00.000Z"
-      },
-      {
-        "title": "Idioten op de weg",
-        "start": "2026-11-28T14:33:00.000Z",
-        "end": "2026-11-28T14:53:00.000Z"
-      },
-      {
-        "title": "Idioten op de weg",
-        "start": "2026-11-28T14:53:00.000Z",
-        "end": "2026-11-28T15:03:00.000Z"
-      },
-      {
-        "title": "Idioten op de weg",
-        "start": "2026-11-28T15:03:00.000Z",
-        "end": "2026-11-28T15:24:00.000Z"
-      },
-      {
-        "title": "Rally special",
-        "start": "2026-11-28T15:24:00.000Z",
-        "end": "2026-11-28T15:33:00.000Z"
-      },
-      {
-        "title": "Idioten op de weg",
-        "start": "2026-11-28T15:33:00.000Z",
-        "end": "2026-11-28T15:57:00.000Z"
+        "title": "Charlie's Angels\n                        Actiekomedie",
+        "start": "2026-11-28T21:54:00.000Z",
+        "end": "2026-11-28T23:45:00.000Z"
       }
     ],
     "RTL 8": [
       {
-        "title": "Teleshop 8: Telvero",
-        "start": "2026-11-28T12:00:00.000Z",
-        "end": "2026-11-28T16:09:00.000Z"
+        "title": "A Perfect Christmas Carol\n                        Romantiek",
+        "start": "2026-11-28T20:54:00.000Z",
+        "end": "2026-11-28T22:32:00.000Z"
+      },
+      {
+        "title": "Never Kiss a Man in a Christmas Sweater\n                        Romantiek",
+        "start": "2026-11-28T22:32:00.000Z",
+        "end": "2026-11-28T22:49:00.000Z"
+      },
+      {
+        "title": "Heaven Down Here\n                        Romantiek",
+        "start": "2026-11-28T22:49:00.000Z",
+        "end": "2026-11-28T22:58:00.000Z"
+      },
+      {
+        "title": "Bed & breakfast België",
+        "start": "2026-11-28T22:58:00.000Z",
+        "end": "2026-11-28T23:58:00.000Z"
       }
     ],
     "SBS 6": [
       {
-        "title": "Prijzenjacht",
-        "start": "2026-11-28T13:25:00.000Z",
-        "end": "2026-11-28T14:00:00.000Z"
+        "title": "De Oranjezondag",
+        "start": "2026-11-28T20:40:00.000Z",
+        "end": "2026-11-28T21:40:00.000Z"
       },
       {
-        "title": "Wie woont het mooist Ierland",
-        "start": "2026-11-28T14:00:00.000Z",
-        "end": "2026-11-28T14:30:00.000Z"
+        "title": "Hart van Nederland",
+        "start": "2026-11-28T21:40:00.000Z",
+        "end": "2026-11-28T22:00:00.000Z"
       },
       {
-        "title": "Wij verbouwen",
-        "start": "2026-11-28T14:30:00.000Z",
-        "end": "2026-11-28T15:00:00.000Z"
+        "title": "Shownieuws",
+        "start": "2026-11-28T22:00:00.000Z",
+        "end": "2026-11-28T22:55:00.000Z"
       },
       {
-        "title": "Techniek maakt toekomst",
-        "start": "2026-11-28T15:00:00.000Z",
-        "end": "2026-11-28T15:30:00.000Z"
+        "title": "Waar is mijn erfenis?",
+        "start": "2026-11-28T22:55:00.000Z",
+        "end": "2026-11-28T22:56:00.000Z"
       },
       {
-        "title": "Nederland in beeld",
-        "start": "2026-11-28T15:30:00.000Z",
-        "end": "2026-11-28T16:00:00.000Z"
+        "title": "Sing with me",
+        "start": "2026-11-28T22:56:00.000Z",
+        "end": "2026-11-28T23:50:00.000Z"
       }
     ],
     "NET 5": [
       {
-        "title": "Een dag in de dierentuin",
-        "start": "2026-11-28T13:50:00.000Z",
-        "end": "2026-11-28T14:27:00.000Z"
+        "title": "Mortal Engines\n                        Fantasy",
+        "start": "2026-11-28T21:08:00.000Z",
+        "end": "2026-11-28T21:53:00.000Z"
       },
       {
-        "title": "Een dag in de dierenkliniek",
-        "start": "2026-11-28T14:27:00.000Z",
-        "end": "2026-11-28T14:51:00.000Z"
+        "title": "Soko Köln",
+        "start": "2026-11-28T21:53:00.000Z",
+        "end": "2026-11-28T22:16:00.000Z"
       },
       {
-        "title": "Een dag in de dierentuin",
-        "start": "2026-11-28T14:51:00.000Z",
-        "end": "2026-11-28T15:22:00.000Z"
+        "title": "House rules Australië",
+        "start": "2026-11-28T22:16:00.000Z",
+        "end": "2026-11-28T22:53:00.000Z"
       },
       {
-        "title": "Een dag in de dierentuin",
-        "start": "2026-11-28T15:22:00.000Z",
-        "end": "2026-11-28T15:29:00.000Z"
+        "title": "The resident",
+        "start": "2026-11-28T22:53:00.000Z",
+        "end": "2026-11-28T23:12:00.000Z"
       },
       {
-        "title": "Een dag in de dierenkliniek",
-        "start": "2026-11-28T15:29:00.000Z",
-        "end": "2026-11-28T15:55:00.000Z"
+        "title": "Fire country",
+        "start": "2026-11-28T23:12:00.000Z",
+        "end": "2026-11-28T23:43:00.000Z"
       }
     ],
-    "Veronica": [],
+    "Veronica": [
+      {
+        "title": "Top Gear",
+        "start": "2026-11-28T21:23:00.000Z",
+        "end": "2026-11-28T22:00:00.000Z"
+      },
+      {
+        "title": "FBI: Most wanted",
+        "start": "2026-11-28T22:00:00.000Z",
+        "end": "2026-11-28T22:17:00.000Z"
+      },
+      {
+        "title": "Overtreders USA",
+        "start": "2026-11-28T22:17:00.000Z",
+        "end": "2026-11-28T22:40:00.000Z"
+      },
+      {
+        "title": "Animal control",
+        "start": "2026-11-28T22:40:00.000Z",
+        "end": "2026-11-28T22:55:00.000Z"
+      },
+      {
+        "title": "Accused",
+        "start": "2026-11-28T22:55:00.000Z",
+        "end": "2026-11-28T23:03:00.000Z"
+      },
+      {
+        "title": "Mad Max Beyond Thunderdome\n                        Actie",
+        "start": "2026-11-28T23:03:00.000Z",
+        "end": "2026-11-28T23:10:00.000Z"
+      },
+      {
+        "title": "Animal control",
+        "start": "2026-11-28T23:10:00.000Z",
+        "end": "2026-11-28T23:37:00.000Z"
+      }
+    ],
     "BBC News": [
       {
-        "title": "Tech Now",
-        "start": "2026-11-28T13:30:00.000Z",
-        "end": "2026-11-28T14:00:00.000Z"
+        "title": "BBC news",
+        "start": "2026-11-28T21:00:00.000Z",
+        "end": "2026-11-28T22:00:00.000Z"
       },
       {
         "title": "BBC news",
-        "start": "2026-11-28T14:00:00.000Z",
-        "end": "2026-11-28T14:30:00.000Z"
+        "start": "2026-11-28T22:00:00.000Z",
+        "end": "2026-11-28T22:30:00.000Z"
       },
       {
-        "title": "Clive Myrie's African adventure",
-        "start": "2026-11-28T14:30:00.000Z",
-        "end": "2026-11-28T15:00:00.000Z"
+        "title": "Newsnight",
+        "start": "2026-11-28T22:30:00.000Z",
+        "end": "2026-11-28T23:00:00.000Z"
       },
       {
         "title": "BBC news",
-        "start": "2026-11-28T15:00:00.000Z",
-        "end": "2026-11-28T15:30:00.000Z"
+        "start": "2026-11-28T23:00:00.000Z",
+        "end": "2026-11-28T23:30:00.000Z"
       },
       {
         "title": "Global eye",
-        "start": "2026-11-28T15:30:00.000Z",
-        "end": "2026-11-28T16:00:00.000Z"
+        "start": "2026-11-28T23:30:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z"
       }
     ],
     "CNN": [
       {
-        "title": "Inside Politics",
-        "start": "2026-11-28T13:00:00.000Z",
-        "end": "2026-11-28T14:00:00.000Z"
+        "title": "CNN Newsroom",
+        "start": "2026-11-28T21:00:00.000Z",
+        "end": "2026-11-28T22:00:00.000Z"
       },
       {
-        "title": "U.S. State of the Union Address",
-        "start": "2026-11-28T14:00:00.000Z",
-        "end": "2026-11-28T15:00:00.000Z"
+        "title": "World Sport",
+        "start": "2026-11-28T22:00:00.000Z",
+        "end": "2026-11-28T22:30:00.000Z"
       },
       {
-        "title": "Fareed Zakaria GPS",
-        "start": "2026-11-28T15:00:00.000Z",
-        "end": "2026-11-28T15:30:00.000Z"
+        "title": "Quest's World of Wonder",
+        "start": "2026-11-28T22:30:00.000Z",
+        "end": "2026-11-28T23:00:00.000Z"
       },
       {
-        "title": "Inside Africa",
-        "start": "2026-11-28T15:30:00.000Z",
-        "end": "2026-11-28T16:00:00.000Z"
+        "title": "CNN Newsroom",
+        "start": "2026-11-28T23:00:00.000Z",
+        "end": "2026-11-29T00:00:00.000Z"
       }
     ]
   }
