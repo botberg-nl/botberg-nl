@@ -1,178 +1,454 @@
 {
-  "generated": "2026-11-29T02:47:25.486Z",
+  "generated": "2026-11-29T11:28:25.167Z",
   "windowHours": 2,
   "channels": {
     "NPO 1": [
       {
         "title": "NOS Journaal",
-        "start": "2026-11-29T01:55:00.000Z",
-        "end": "2026-11-29T04:50:00.000Z"
+        "start": "2026-11-29T11:20:00.000Z",
+        "end": "2026-11-29T11:30:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-11-29T11:30:00.000Z",
+        "end": "2026-11-29T11:40:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-11-29T11:40:00.000Z",
+        "end": "2026-11-29T12:00:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-11-29T12:00:00.000Z",
+        "end": "2026-11-29T12:10:00.000Z"
+      },
+      {
+        "title": "MAX Muziekspecial",
+        "start": "2026-11-29T12:10:00.000Z",
+        "end": "2026-11-29T12:25:00.000Z"
+      },
+      {
+        "title": "Kook mee met MAX",
+        "start": "2026-11-29T12:25:00.000Z",
+        "end": "2026-11-29T12:35:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-11-29T12:35:00.000Z",
+        "end": "2026-11-29T13:00:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-11-29T13:00:00.000Z",
+        "end": "2026-11-29T13:20:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-11-29T13:20:00.000Z",
+        "end": "2026-11-29T13:30:00.000Z"
       }
     ],
     "NPO 2": [
       {
-        "title": "Nieuwsuur",
-        "start": "2026-11-29T01:20:00.000Z",
-        "end": "2026-11-29T06:00:00.000Z"
+        "title": "Kook mee met MAX",
+        "start": "2026-11-29T11:15:00.000Z",
+        "end": "2026-11-29T11:30:00.000Z"
+      },
+      {
+        "title": "MAX Maakt Mogelijk",
+        "start": "2026-11-29T11:30:00.000Z",
+        "end": "2026-11-29T11:35:00.000Z"
+      },
+      {
+        "title": "Focus",
+        "start": "2026-11-29T11:35:00.000Z",
+        "end": "2026-11-29T12:00:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-11-29T12:00:00.000Z",
+        "end": "2026-11-29T12:10:00.000Z"
+      },
+      {
+        "title": "Fryslân dok",
+        "start": "2026-11-29T12:10:00.000Z",
+        "end": "2026-11-29T12:20:00.000Z"
+      },
+      {
+        "title": "Stand van Nederland",
+        "start": "2026-11-29T12:20:00.000Z",
+        "end": "2026-11-29T12:40:00.000Z"
+      },
+      {
+        "title": "Nu te zien!",
+        "start": "2026-11-29T12:40:00.000Z",
+        "end": "2026-11-29T12:50:00.000Z"
+      },
+      {
+        "title": "De ongelooflijke podcast",
+        "start": "2026-11-29T12:50:00.000Z",
+        "end": "2026-11-29T12:55:00.000Z"
+      },
+      {
+        "title": "Hollands glorie",
+        "start": "2026-11-29T12:55:00.000Z",
+        "end": "2026-11-29T13:40:00.000Z"
       }
     ],
     "NPO 3": [
       {
-        "title": "Tekst-tv",
-        "start": "2026-11-29T02:34:00.000Z",
-        "end": "2026-11-29T02:55:00.000Z"
+        "title": "Coop Troep",
+        "start": "2026-11-29T11:25:00.000Z",
+        "end": "2026-11-29T11:30:00.000Z"
       },
       {
-        "title": "Studio sport",
-        "start": "2026-11-29T02:55:00.000Z",
-        "end": "2026-11-29T03:05:00.000Z"
+        "title": "Zin in Zappelin",
+        "start": "2026-11-29T11:30:00.000Z",
+        "end": "2026-11-29T11:33:00.000Z"
       },
       {
-        "title": "First dates",
-        "start": "2026-11-29T03:05:00.000Z",
-        "end": "2026-11-29T03:20:00.000Z"
+        "title": "Zin in Zappelin",
+        "start": "2026-11-29T11:33:00.000Z",
+        "end": "2026-11-29T11:35:00.000Z"
       },
       {
-        "title": "Paddington\n                        Familie",
-        "start": "2026-11-29T03:20:00.000Z",
-        "end": "2026-11-29T03:35:00.000Z"
+        "title": "Het sinterklaasjournaal",
+        "start": "2026-11-29T11:35:00.000Z",
+        "end": "2026-11-29T11:45:00.000Z"
       },
       {
-        "title": "Studio sport voetbal",
-        "start": "2026-11-29T03:35:00.000Z",
-        "end": "2026-11-29T05:00:00.000Z"
+        "title": "Grizzy en de lemmingen",
+        "start": "2026-11-29T11:45:00.000Z",
+        "end": "2026-11-29T11:46:00.000Z"
+      },
+      {
+        "title": "Zin in Zappelin",
+        "start": "2026-11-29T11:46:00.000Z",
+        "end": "2026-11-29T11:50:00.000Z"
+      },
+      {
+        "title": "Vilda",
+        "start": "2026-11-29T11:50:00.000Z",
+        "end": "2026-11-29T11:55:00.000Z"
+      },
+      {
+        "title": "Machtige Mike",
+        "start": "2026-11-29T11:55:00.000Z",
+        "end": "2026-11-29T11:56:00.000Z"
+      },
+      {
+        "title": "Zin in Zappelin",
+        "start": "2026-11-29T11:56:00.000Z",
+        "end": "2026-11-29T12:00:00.000Z"
+      },
+      {
+        "title": "Kindertijd",
+        "start": "2026-11-29T12:00:00.000Z",
+        "end": "2026-11-29T12:07:00.000Z"
+      },
+      {
+        "title": "Zin in Zappelin",
+        "start": "2026-11-29T12:07:00.000Z",
+        "end": "2026-11-29T12:10:00.000Z"
+      },
+      {
+        "title": "Zin in Zappelin",
+        "start": "2026-11-29T12:10:00.000Z",
+        "end": "2026-11-29T12:15:00.000Z"
+      },
+      {
+        "title": "Pieter Konijn",
+        "start": "2026-11-29T12:15:00.000Z",
+        "end": "2026-11-29T12:25:00.000Z"
+      },
+      {
+        "title": "Zappsport",
+        "start": "2026-11-29T12:25:00.000Z",
+        "end": "2026-11-29T12:30:00.000Z"
+      },
+      {
+        "title": "Rubble & crew",
+        "start": "2026-11-29T12:30:00.000Z",
+        "end": "2026-11-29T12:40:00.000Z"
+      },
+      {
+        "title": "Bob de bouwer",
+        "start": "2026-11-29T12:40:00.000Z",
+        "end": "2026-11-29T12:45:00.000Z"
+      },
+      {
+        "title": "De achterblijvers",
+        "start": "2026-11-29T12:45:00.000Z",
+        "end": "2026-11-29T12:55:00.000Z"
+      },
+      {
+        "title": "Dora",
+        "start": "2026-11-29T12:55:00.000Z",
+        "end": "2026-11-29T13:05:00.000Z"
+      },
+      {
+        "title": "Sam Sam",
+        "start": "2026-11-29T13:05:00.000Z",
+        "end": "2026-11-29T13:15:00.000Z"
+      },
+      {
+        "title": "Mike de ridder",
+        "start": "2026-11-29T13:15:00.000Z",
+        "end": "2026-11-29T13:20:00.000Z"
+      },
+      {
+        "title": "Verborgen verhalen",
+        "start": "2026-11-29T13:20:00.000Z",
+        "end": "2026-11-29T13:25:00.000Z"
+      },
+      {
+        "title": "Zing met Zappelin",
+        "start": "2026-11-29T13:25:00.000Z",
+        "end": "2026-11-29T13:45:00.000Z"
       }
     ],
     "RTL 4": [
       {
-        "title": "Teleshop 4: Tommy teleshopping",
-        "start": "2026-11-29T01:05:00.000Z",
-        "end": "2026-11-29T04:57:00.000Z"
+        "title": "Cruise life",
+        "start": "2026-11-29T11:28:00.000Z",
+        "end": "2026-11-29T11:45:00.000Z"
+      },
+      {
+        "title": "The bold and the beautiful",
+        "start": "2026-11-29T11:45:00.000Z",
+        "end": "2026-11-29T11:58:00.000Z"
+      },
+      {
+        "title": "Theatertijd",
+        "start": "2026-11-29T11:58:00.000Z",
+        "end": "2026-11-29T12:29:00.000Z"
+      },
+      {
+        "title": "Way of living",
+        "start": "2026-11-29T12:29:00.000Z",
+        "end": "2026-11-29T12:35:00.000Z"
+      },
+      {
+        "title": "Ik weet er alles van!",
+        "start": "2026-11-29T12:35:00.000Z",
+        "end": "2026-11-29T12:58:00.000Z"
+      },
+      {
+        "title": "De mooiste wegen",
+        "start": "2026-11-29T12:58:00.000Z",
+        "end": "2026-11-29T13:24:00.000Z"
+      },
+      {
+        "title": "Renze",
+        "start": "2026-11-29T13:24:00.000Z",
+        "end": "2026-11-29T13:27:00.000Z"
+      },
+      {
+        "title": "De cruise familie",
+        "start": "2026-11-29T13:27:00.000Z",
+        "end": "2026-11-29T13:57:00.000Z"
       }
     ],
     "RTL 5": [
       {
+        "title": "Teleshop 5: Telvero",
+        "start": "2026-11-29T09:30:00.000Z",
+        "end": "2026-11-29T11:30:00.000Z"
+      },
+      {
         "title": "Teleshop 5: Tommy teleshopping",
-        "start": "2026-11-29T01:10:00.000Z",
-        "end": "2026-11-29T04:30:00.000Z"
+        "start": "2026-11-29T11:30:00.000Z",
+        "end": "2026-11-29T13:01:00.000Z"
       },
       {
         "title": "Teleshop 5: Telvero",
-        "start": "2026-11-29T04:30:00.000Z",
-        "end": "2026-11-29T06:00:00.000Z"
+        "start": "2026-11-29T13:01:00.000Z",
+        "end": "2026-11-29T13:30:00.000Z"
       }
     ],
     "RTL 7": [
       {
-        "title": "Teleshop",
-        "start": "2026-11-29T01:10:00.000Z",
-        "end": "2026-11-29T04:59:00.000Z"
+        "title": "Idioten op de weg",
+        "start": "2026-11-29T11:25:00.000Z",
+        "end": "2026-11-29T11:32:00.000Z"
+      },
+      {
+        "title": "Idioten op de weg",
+        "start": "2026-11-29T11:32:00.000Z",
+        "end": "2026-11-29T11:48:00.000Z"
+      },
+      {
+        "title": "Idioten op de weg",
+        "start": "2026-11-29T11:48:00.000Z",
+        "end": "2026-11-29T12:02:00.000Z"
+      },
+      {
+        "title": "Idioten op de weg",
+        "start": "2026-11-29T12:02:00.000Z",
+        "end": "2026-11-29T12:14:00.000Z"
+      },
+      {
+        "title": "Idioten op de weg",
+        "start": "2026-11-29T12:14:00.000Z",
+        "end": "2026-11-29T12:32:00.000Z"
+      },
+      {
+        "title": "RTL Autowereld",
+        "start": "2026-11-29T12:32:00.000Z",
+        "end": "2026-11-29T12:40:00.000Z"
+      },
+      {
+        "title": "De sterkste man van Nederland",
+        "start": "2026-11-29T12:40:00.000Z",
+        "end": "2026-11-29T13:01:00.000Z"
+      },
+      {
+        "title": "Idioten op de weg",
+        "start": "2026-11-29T13:01:00.000Z",
+        "end": "2026-11-29T13:31:00.000Z"
       }
     ],
     "RTL 8": [
       {
         "title": "Teleshop 8: Telvero",
-        "start": "2026-11-29T01:01:00.000Z",
-        "end": "2026-11-29T05:15:00.000Z"
+        "start": "2026-11-29T10:30:00.000Z",
+        "end": "2026-11-29T12:00:00.000Z"
+      },
+      {
+        "title": "Teleshop 8: Telvero",
+        "start": "2026-11-29T12:00:00.000Z",
+        "end": "2026-11-29T16:06:00.000Z"
       }
     ],
     "SBS 6": [
       {
-        "title": "Hart van Nederland",
-        "start": "2026-11-29T00:40:00.000Z",
-        "end": "2026-11-29T05:00:00.000Z"
+        "title": "Man bijt hond",
+        "start": "2026-11-29T11:20:00.000Z",
+        "end": "2026-11-29T11:30:00.000Z"
+      },
+      {
+        "title": "vtwonen weer verliefd op je huis",
+        "start": "2026-11-29T11:30:00.000Z",
+        "end": "2026-11-29T12:00:00.000Z"
+      },
+      {
+        "title": "Bouwen aan de toekomst",
+        "start": "2026-11-29T12:00:00.000Z",
+        "end": "2026-11-29T12:30:00.000Z"
+      },
+      {
+        "title": "De bondgenoten",
+        "start": "2026-11-29T12:30:00.000Z",
+        "end": "2026-11-29T13:00:00.000Z"
+      },
+      {
+        "title": "Sing with me",
+        "start": "2026-11-29T13:00:00.000Z",
+        "end": "2026-11-29T13:25:00.000Z"
+      },
+      {
+        "title": "De bondgenoten",
+        "start": "2026-11-29T13:25:00.000Z",
+        "end": "2026-11-29T13:55:00.000Z"
       }
     ],
     "NET 5": [
       {
-        "title": "Loop: Hart van Nederland",
-        "start": "2026-11-29T00:48:00.000Z",
-        "end": "2026-11-29T04:44:00.000Z"
+        "title": "MasterChef Australië",
+        "start": "2026-11-29T11:16:00.000Z",
+        "end": "2026-11-29T11:53:00.000Z"
       },
       {
-        "title": "Loop: Hart van Nederland",
-        "start": "2026-11-29T04:44:00.000Z",
-        "end": "2026-11-29T04:45:00.000Z"
+        "title": "vtwonen weer verliefd op je huis",
+        "start": "2026-11-29T11:53:00.000Z",
+        "end": "2026-11-29T12:18:00.000Z"
       },
       {
-        "title": "Loop: Hart van Nederland",
-        "start": "2026-11-29T04:45:00.000Z",
-        "end": "2026-11-29T06:20:00.000Z"
+        "title": "Telvero",
+        "start": "2026-11-29T12:18:00.000Z",
+        "end": "2026-11-29T12:48:00.000Z"
+      },
+      {
+        "title": "Flo",
+        "start": "2026-11-29T12:48:00.000Z",
+        "end": "2026-11-29T12:51:00.000Z"
+      },
+      {
+        "title": "Een dag in de dierentuin",
+        "start": "2026-11-29T12:51:00.000Z",
+        "end": "2026-11-29T13:19:00.000Z"
+      },
+      {
+        "title": "My kitchen rules Australië",
+        "start": "2026-11-29T13:19:00.000Z",
+        "end": "2026-11-29T13:50:00.000Z"
       }
     ],
-    "Veronica": [],
+    "Veronica": [
+      {
+        "title": "Pause",
+        "start": "2026-11-29T01:39:00.000Z",
+        "end": "2026-11-29T17:00:00.000Z"
+      }
+    ],
     "BBC News": [
       {
-        "title": "BBC Sport",
-        "start": "2026-11-29T02:45:00.000Z",
-        "end": "2026-11-29T03:00:00.000Z"
-      },
-      {
-        "title": "Newsday",
-        "start": "2026-11-29T03:00:00.000Z",
-        "end": "2026-11-29T03:30:00.000Z"
+        "title": "BBC news",
+        "start": "2026-11-29T11:00:00.000Z",
+        "end": "2026-11-29T11:30:00.000Z"
       },
       {
         "title": "Business Today",
-        "start": "2026-11-29T03:30:00.000Z",
-        "end": "2026-11-29T03:45:00.000Z"
+        "start": "2026-11-29T11:30:00.000Z",
+        "end": "2026-11-29T11:45:00.000Z"
       },
       {
-        "title": "BBC Sport",
-        "start": "2026-11-29T03:45:00.000Z",
-        "end": "2026-11-29T04:00:00.000Z"
+        "title": "BBC news",
+        "start": "2026-11-29T11:45:00.000Z",
+        "end": "2026-11-29T11:55:00.000Z"
       },
       {
-        "title": "Newsday",
-        "start": "2026-11-29T04:00:00.000Z",
-        "end": "2026-11-29T04:30:00.000Z"
+        "title": "Africa Enterprise",
+        "start": "2026-11-29T11:55:00.000Z",
+        "end": "2026-11-29T12:00:00.000Z"
       },
       {
-        "title": "Business Today",
-        "start": "2026-11-29T04:30:00.000Z",
-        "end": "2026-11-29T04:45:00.000Z"
+        "title": "BBC News Now",
+        "start": "2026-11-29T12:00:00.000Z",
+        "end": "2026-11-29T12:30:00.000Z"
       },
       {
-        "title": "BBC Sport",
-        "start": "2026-11-29T04:45:00.000Z",
-        "end": "2026-11-29T05:00:00.000Z"
+        "title": "BBC News Now",
+        "start": "2026-11-29T12:30:00.000Z",
+        "end": "2026-11-29T13:00:00.000Z"
+      },
+      {
+        "title": "BBC News Now",
+        "start": "2026-11-29T13:00:00.000Z",
+        "end": "2026-11-29T13:30:00.000Z"
       }
     ],
     "CNN": [
       {
-        "title": "Seasons",
-        "start": "2026-11-29T02:30:00.000Z",
-        "end": "2026-11-29T03:00:00.000Z"
-      },
-      {
-        "title": "CNN NewsNight",
-        "start": "2026-11-29T03:00:00.000Z",
-        "end": "2026-11-29T03:30:00.000Z"
-      },
-      {
-        "title": "Marketplace Africa",
-        "start": "2026-11-29T03:30:00.000Z",
-        "end": "2026-11-29T03:45:00.000Z"
-      },
-      {
-        "title": "CNN Marketplace Europe",
-        "start": "2026-11-29T03:45:00.000Z",
-        "end": "2026-11-29T04:00:00.000Z"
-      },
-      {
-        "title": "Seasons",
-        "start": "2026-11-29T04:00:00.000Z",
-        "end": "2026-11-29T04:30:00.000Z"
+        "title": "CNN This Morning",
+        "start": "2026-11-29T11:00:00.000Z",
+        "end": "2026-11-29T11:30:00.000Z"
       },
       {
         "title": "Inside Africa",
-        "start": "2026-11-29T04:30:00.000Z",
-        "end": "2026-11-29T04:45:00.000Z"
+        "start": "2026-11-29T11:30:00.000Z",
+        "end": "2026-11-29T12:00:00.000Z"
       },
       {
-        "title": "CNN Marketplace Europe",
-        "start": "2026-11-29T04:45:00.000Z",
-        "end": "2026-11-29T05:00:00.000Z"
+        "title": "CNN News Central",
+        "start": "2026-11-29T12:00:00.000Z",
+        "end": "2026-11-29T13:00:00.000Z"
+      },
+      {
+        "title": "CNN News Central",
+        "start": "2026-11-29T13:00:00.000Z",
+        "end": "2026-11-29T13:30:00.000Z"
       }
     ]
   }
