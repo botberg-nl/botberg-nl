@@ -1,269 +1,184 @@
 {
-  "generated": "2026-11-29T19:30:02.020Z",
+  "generated": "2026-11-30T01:35:11.292Z",
   "windowHours": 2,
   "channels": {
     "NPO 1": [
       {
-        "title": "Weer",
-        "start": "2026-11-29T19:27:00.000Z",
-        "end": "2026-11-29T19:40:00.000Z"
+        "title": "NOS Journaal",
+        "start": "2026-11-30T01:35:00.000Z",
+        "end": "2026-11-30T01:50:00.000Z"
       },
       {
-        "title": "Hunted",
-        "start": "2026-11-29T19:40:00.000Z",
-        "end": "2026-11-29T20:25:00.000Z"
+        "title": "NOS Journaal",
+        "start": "2026-11-30T01:50:00.000Z",
+        "end": "2026-11-30T01:55:00.000Z"
       },
       {
-        "title": "Zorg uit handen",
-        "start": "2026-11-29T20:25:00.000Z",
-        "end": "2026-11-29T20:40:00.000Z"
-      },
-      {
-        "title": "De grote Top 2000 quiz",
-        "start": "2026-11-29T20:40:00.000Z",
-        "end": "2026-11-29T21:15:00.000Z"
-      },
-      {
-        "title": "Pauw, De Wit & Moggré",
-        "start": "2026-11-29T21:15:00.000Z",
-        "end": "2026-11-29T21:40:00.000Z"
+        "title": "NOS Journaal",
+        "start": "2026-11-30T01:55:00.000Z",
+        "end": "2026-11-30T04:50:00.000Z"
       }
     ],
     "NPO 2": [
       {
-        "title": "Radar",
-        "start": "2026-11-29T19:25:00.000Z",
-        "end": "2026-11-29T20:00:00.000Z"
-      },
-      {
-        "title": "Gezichten van Gaza",
-        "start": "2026-11-29T20:00:00.000Z",
-        "end": "2026-11-29T20:15:00.000Z"
-      },
-      {
-        "title": "Opsporing verzocht",
-        "start": "2026-11-29T20:15:00.000Z",
-        "end": "2026-11-29T20:25:00.000Z"
-      },
-      {
-        "title": "Bureau buitenland",
-        "start": "2026-11-29T20:25:00.000Z",
-        "end": "2026-11-29T21:00:00.000Z"
-      },
-      {
         "title": "Nieuwsuur",
-        "start": "2026-11-29T21:00:00.000Z",
-        "end": "2026-11-29T21:40:00.000Z"
+        "start": "2026-11-30T01:20:00.000Z",
+        "end": "2026-11-30T06:00:00.000Z"
       }
     ],
     "NPO 3": [
       {
-        "title": "Van Roosmalen & Groenteman",
-        "start": "2026-11-29T19:25:00.000Z",
-        "end": "2026-11-29T19:55:00.000Z"
+        "title": "Wat mannen niet vertellen",
+        "start": "2026-11-30T01:15:00.000Z",
+        "end": "2026-11-30T01:45:00.000Z"
       },
       {
-        "title": "Sluipschutters",
-        "start": "2026-11-29T19:55:00.000Z",
-        "end": "2026-11-29T20:25:00.000Z"
+        "title": "Eva",
+        "start": "2026-11-30T01:45:00.000Z",
+        "end": "2026-11-30T01:55:00.000Z"
       },
       {
-        "title": "Dirty Tony",
-        "start": "2026-11-29T20:25:00.000Z",
-        "end": "2026-11-29T21:05:00.000Z"
+        "title": "Studio sport voetbal",
+        "start": "2026-11-30T01:55:00.000Z",
+        "end": "2026-11-30T02:00:00.000Z"
       },
       {
-        "title": "Boerderij Van Dorst",
-        "start": "2026-11-29T21:05:00.000Z",
-        "end": "2026-11-29T21:10:00.000Z"
+        "title": "Eva",
+        "start": "2026-11-30T02:00:00.000Z",
+        "end": "2026-11-30T02:34:00.000Z"
       },
       {
-        "title": "The Garden of Earthly Delights\n                        Drama",
-        "start": "2026-11-29T21:10:00.000Z",
-        "end": "2026-11-29T21:15:00.000Z"
+        "title": "Tekst-tv",
+        "start": "2026-11-30T02:34:00.000Z",
+        "end": "2026-11-30T02:45:00.000Z"
       },
       {
-        "title": "Draadstaal",
-        "start": "2026-11-29T21:15:00.000Z",
-        "end": "2026-11-29T21:50:00.000Z"
+        "title": "Paddington\n                        Familie",
+        "start": "2026-11-30T02:45:00.000Z",
+        "end": "2026-11-30T02:55:00.000Z"
+      },
+      {
+        "title": "Studio sport",
+        "start": "2026-11-30T02:55:00.000Z",
+        "end": "2026-11-30T03:20:00.000Z"
+      },
+      {
+        "title": "Paddington\n                        Familie",
+        "start": "2026-11-30T03:20:00.000Z",
+        "end": "2026-11-30T03:35:00.000Z"
+      },
+      {
+        "title": "Studio sport voetbal",
+        "start": "2026-11-30T03:35:00.000Z",
+        "end": "2026-11-30T05:01:00.000Z"
       }
     ],
     "RTL 4": [
       {
-        "title": "Expeditie Robinson",
-        "start": "2026-11-29T19:07:00.000Z",
-        "end": "2026-11-29T19:31:00.000Z"
-      },
-      {
-        "title": "De moeite waard?!",
-        "start": "2026-11-29T19:31:00.000Z",
-        "end": "2026-11-29T20:38:00.000Z"
-      },
-      {
-        "title": "Postcode Loterij Eén tegen 100",
-        "start": "2026-11-29T20:38:00.000Z",
-        "end": "2026-11-29T21:03:00.000Z"
-      },
-      {
-        "title": "Renze",
-        "start": "2026-11-29T21:03:00.000Z",
-        "end": "2026-11-29T21:36:00.000Z"
+        "title": "Teleshop 4: Tommy teleshopping",
+        "start": "2026-11-30T01:03:00.000Z",
+        "end": "2026-11-30T04:57:00.000Z"
       }
     ],
     "RTL 5": [
       {
-        "title": "Zeeman confronteert",
-        "start": "2026-11-29T19:27:00.000Z",
-        "end": "2026-11-29T20:24:00.000Z"
-      },
-      {
-        "title": "Zeeman confronteert",
-        "start": "2026-11-29T20:24:00.000Z",
-        "end": "2026-11-29T21:00:00.000Z"
-      },
-      {
-        "title": "112 vandaag",
-        "start": "2026-11-29T21:00:00.000Z",
-        "end": "2026-11-29T21:23:00.000Z"
-      },
-      {
-        "title": "RTL Weer",
-        "start": "2026-11-29T21:23:00.000Z",
-        "end": "2026-11-29T21:26:00.000Z"
-      },
-      {
-        "title": "Als de brandweer",
-        "start": "2026-11-29T21:26:00.000Z",
-        "end": "2026-11-29T21:58:00.000Z"
+        "title": "Teleshop 5: Tommy teleshopping",
+        "start": "2026-11-30T01:10:00.000Z",
+        "end": "2026-11-30T04:30:00.000Z"
       }
     ],
     "RTL 7": [
       {
-        "title": "Tomb Raider\n                        Actie",
-        "start": "2026-11-29T19:27:00.000Z",
-        "end": "2026-11-29T21:52:00.000Z"
+        "title": "Teleshop",
+        "start": "2026-11-30T01:10:00.000Z",
+        "end": "2026-11-30T04:59:00.000Z"
       }
     ],
     "RTL 8": [
       {
-        "title": "The Santa Class\n                        Romantiek",
-        "start": "2026-11-29T19:25:00.000Z",
-        "end": "2026-11-29T20:54:00.000Z"
-      },
-      {
-        "title": "A Perfect Christmas Carol\n                        Romantiek",
-        "start": "2026-11-29T20:54:00.000Z",
-        "end": "2026-11-29T21:12:00.000Z"
-      },
-      {
-        "title": "A Dash Of Christmas\n                        Romantiek",
-        "start": "2026-11-29T21:12:00.000Z",
-        "end": "2026-11-29T22:32:00.000Z"
+        "title": "Teleshop 8: Telvero",
+        "start": "2026-11-30T01:01:00.000Z",
+        "end": "2026-11-30T05:30:00.000Z"
       }
     ],
     "SBS 6": [
       {
-        "title": "Oh oh Den Haag",
-        "start": "2026-11-29T19:30:00.000Z",
-        "end": "2026-11-29T20:35:00.000Z"
-      },
-      {
-        "title": "Vandaag inside",
-        "start": "2026-11-29T20:35:00.000Z",
-        "end": "2026-11-29T20:40:00.000Z"
-      },
-      {
-        "title": "De Oranjezondag",
-        "start": "2026-11-29T20:40:00.000Z",
-        "end": "2026-11-29T21:40:00.000Z"
+        "title": "Hart van Nederland",
+        "start": "2026-11-30T00:35:00.000Z",
+        "end": "2026-11-30T05:00:00.000Z"
       }
     ],
     "NET 5": [
       {
-        "title": "Love island vips",
-        "start": "2026-11-29T19:27:00.000Z",
-        "end": "2026-11-29T20:26:00.000Z"
-      },
-      {
-        "title": "Het roer om",
-        "start": "2026-11-29T20:26:00.000Z",
-        "end": "2026-11-29T21:08:00.000Z"
-      },
-      {
-        "title": "Mortal Engines\n                        Fantasy",
-        "start": "2026-11-29T21:08:00.000Z",
-        "end": "2026-11-29T21:25:00.000Z"
-      },
-      {
-        "title": "Het roer om",
-        "start": "2026-11-29T21:25:00.000Z",
-        "end": "2026-11-29T22:25:00.000Z"
+        "title": "Loop: Hart van Nederland",
+        "start": "2026-11-30T00:41:00.000Z",
+        "end": "2026-11-30T04:44:00.000Z"
       }
     ],
     "Veronica": [
       {
-        "title": "The Meg\n                        Actie",
-        "start": "2026-11-29T19:30:00.000Z",
-        "end": "2026-11-29T19:55:00.000Z"
+        "title": "Hart van Nederland",
+        "start": "2026-11-30T01:20:00.000Z",
+        "end": "2026-11-30T01:39:00.000Z"
       },
       {
-        "title": "Criminal minds",
-        "start": "2026-11-29T19:55:00.000Z",
-        "end": "2026-11-29T21:00:00.000Z"
-      },
-      {
-        "title": "FBI",
-        "start": "2026-11-29T21:00:00.000Z",
-        "end": "2026-11-29T21:35:00.000Z"
+        "title": "Pause",
+        "start": "2026-11-30T01:39:00.000Z",
+        "end": "2026-11-30T02:09:00.000Z"
       }
     ],
     "BBC News": [
       {
-        "title": "The World Today with Maryam Moshiri",
-        "start": "2026-11-29T19:30:00.000Z",
-        "end": "2026-11-29T19:55:00.000Z"
-      },
-      {
         "title": "Tech Now",
-        "start": "2026-11-29T19:55:00.000Z",
-        "end": "2026-11-29T20:00:00.000Z"
+        "start": "2026-11-30T01:30:00.000Z",
+        "end": "2026-11-30T02:00:00.000Z"
       },
       {
-        "title": "The Context USA",
-        "start": "2026-11-29T20:00:00.000Z",
-        "end": "2026-11-29T20:30:00.000Z"
+        "title": "Newsday",
+        "start": "2026-11-30T02:00:00.000Z",
+        "end": "2026-11-30T02:30:00.000Z"
       },
       {
-        "title": "The Context USA",
-        "start": "2026-11-29T20:30:00.000Z",
-        "end": "2026-11-29T21:00:00.000Z"
+        "title": "Business Today",
+        "start": "2026-11-30T02:30:00.000Z",
+        "end": "2026-11-30T02:45:00.000Z"
       },
       {
-        "title": "The Context with Christian Fraser",
-        "start": "2026-11-29T21:00:00.000Z",
-        "end": "2026-11-29T21:30:00.000Z"
+        "title": "BBC Sport",
+        "start": "2026-11-30T02:45:00.000Z",
+        "end": "2026-11-30T03:00:00.000Z"
       },
       {
-        "title": "The Context with Christian Fraser",
-        "start": "2026-11-29T21:30:00.000Z",
-        "end": "2026-11-29T21:55:00.000Z"
+        "title": "Newsday",
+        "start": "2026-11-30T03:00:00.000Z",
+        "end": "2026-11-30T03:30:00.000Z"
+      },
+      {
+        "title": "Business Today",
+        "start": "2026-11-30T03:30:00.000Z",
+        "end": "2026-11-30T03:45:00.000Z"
       }
     ],
     "CNN": [
       {
-        "title": "Isa Soares Tonight",
-        "start": "2026-11-29T19:00:00.000Z",
-        "end": "2026-11-29T20:00:00.000Z"
+        "title": "Anderson Cooper 360",
+        "start": "2026-11-30T01:00:00.000Z",
+        "end": "2026-11-30T02:00:00.000Z"
       },
       {
-        "title": "What We Know with Max Foster",
-        "start": "2026-11-29T20:00:00.000Z",
-        "end": "2026-11-29T21:00:00.000Z"
+        "title": "The Source with Kaitlan Collins",
+        "start": "2026-11-30T02:00:00.000Z",
+        "end": "2026-11-30T03:00:00.000Z"
       },
       {
-        "title": "Quest Means Business",
-        "start": "2026-11-29T21:00:00.000Z",
-        "end": "2026-11-29T22:00:00.000Z"
+        "title": "CNN NewsNight",
+        "start": "2026-11-30T03:00:00.000Z",
+        "end": "2026-11-30T03:30:00.000Z"
+      },
+      {
+        "title": "Marketplace Africa",
+        "start": "2026-11-30T03:30:00.000Z",
+        "end": "2026-11-30T03:45:00.000Z"
       }
     ]
   }
