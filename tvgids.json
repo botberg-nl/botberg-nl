@@ -1,384 +1,374 @@
 {
-  "generated": "2026-12-04T08:58:27.910Z",
+  "generated": "2026-12-04T17:50:02.268Z",
   "windowHours": 2,
   "channels": {
     "NPO 1": [
       {
-        "title": "NOS Journaal",
-        "start": "2026-12-04T08:45:00.000Z",
-        "end": "2026-12-04T09:00:00.000Z"
+        "title": "Schaatsen: Wereldbeker Heerenveen",
+        "start": "2026-12-04T17:50:00.000Z",
+        "end": "2026-12-04T17:55:00.000Z"
+      },
+      {
+        "title": "Voetbal - WK-kwalificatieplay-off (v): Nederland - Slovenië",
+        "start": "2026-12-04T17:55:00.000Z",
+        "end": "2026-12-04T18:30:00.000Z"
+      },
+      {
+        "title": "Carrie op vrijdag",
+        "start": "2026-12-04T18:30:00.000Z",
+        "end": "2026-12-04T19:00:00.000Z"
       },
       {
         "title": "NOS Journaal",
-        "start": "2026-12-04T09:00:00.000Z",
-        "end": "2026-12-04T09:15:00.000Z"
+        "start": "2026-12-04T19:00:00.000Z",
+        "end": "2026-12-04T19:28:00.000Z"
       },
       {
-        "title": "Het MAX Orkest concert",
-        "start": "2026-12-04T09:15:00.000Z",
-        "end": "2026-12-04T09:30:00.000Z"
+        "title": "Weer",
+        "start": "2026-12-04T19:28:00.000Z",
+        "end": "2026-12-04T19:30:00.000Z"
       },
       {
-        "title": "MAX geheugentrainer",
-        "start": "2026-12-04T09:30:00.000Z",
-        "end": "2026-12-04T09:45:00.000Z"
+        "title": "Sint & De Leeuw",
+        "start": "2026-12-04T19:30:00.000Z",
+        "end": "2026-12-04T19:40:00.000Z"
       },
       {
-        "title": "NOS Journaal",
-        "start": "2026-12-04T09:45:00.000Z",
-        "end": "2026-12-04T10:00:00.000Z"
-      },
-      {
-        "title": "NOS Journaal",
-        "start": "2026-12-04T10:00:00.000Z",
-        "end": "2026-12-04T10:15:00.000Z"
-      },
-      {
-        "title": "Tijd voor MAX",
-        "start": "2026-12-04T10:15:00.000Z",
-        "end": "2026-12-04T10:20:00.000Z"
-      },
-      {
-        "title": "Heel Holland bakt",
-        "start": "2026-12-04T10:20:00.000Z",
-        "end": "2026-12-04T11:00:00.000Z"
+        "title": "Flikken Rotterdam",
+        "start": "2026-12-04T19:40:00.000Z",
+        "end": "2026-12-04T20:35:00.000Z"
       }
     ],
     "NPO 2": [
       {
-        "title": "Nieuwsuur",
-        "start": "2026-12-04T08:55:00.000Z",
-        "end": "2026-12-04T09:30:00.000Z"
-      },
-      {
-        "title": "Podium klassiek masterclass",
-        "start": "2026-12-04T09:30:00.000Z",
-        "end": "2026-12-04T09:45:00.000Z"
+        "title": "Nederland zingt",
+        "start": "2026-12-04T17:45:00.000Z",
+        "end": "2026-12-04T18:05:00.000Z"
       },
       {
         "title": "BinnensteBuiten",
-        "start": "2026-12-04T09:45:00.000Z",
-        "end": "2026-12-04T10:25:00.000Z"
+        "start": "2026-12-04T18:05:00.000Z",
+        "end": "2026-12-04T18:25:00.000Z"
       },
       {
-        "title": "Aldith wil meer ... klassiek",
-        "start": "2026-12-04T10:25:00.000Z",
-        "end": "2026-12-04T10:40:00.000Z"
+        "title": "Kassa",
+        "start": "2026-12-04T18:25:00.000Z",
+        "end": "2026-12-04T18:50:00.000Z"
       },
       {
-        "title": "Iedereen verlicht",
-        "start": "2026-12-04T10:40:00.000Z",
-        "end": "2026-12-04T11:00:00.000Z"
+        "title": "Meldpunt actueel",
+        "start": "2026-12-04T18:50:00.000Z",
+        "end": "2026-12-04T19:15:00.000Z"
+      },
+      {
+        "title": "Blauw bloed",
+        "start": "2026-12-04T19:15:00.000Z",
+        "end": "2026-12-04T19:25:00.000Z"
+      },
+      {
+        "title": "2 voor 12",
+        "start": "2026-12-04T19:25:00.000Z",
+        "end": "2026-12-04T19:40:00.000Z"
+      },
+      {
+        "title": "Hollands glorie",
+        "start": "2026-12-04T19:40:00.000Z",
+        "end": "2026-12-04T20:05:00.000Z"
       }
     ],
     "NPO 3": [
       {
-        "title": "Pingu in de stad",
-        "start": "2026-12-04T08:50:00.000Z",
-        "end": "2026-12-04T09:00:00.000Z"
+        "title": "Het klokhuis",
+        "start": "2026-12-04T17:45:00.000Z",
+        "end": "2026-12-04T18:00:00.000Z"
       },
       {
-        "title": "Masha en de beer",
-        "start": "2026-12-04T09:00:00.000Z",
-        "end": "2026-12-04T09:05:00.000Z"
+        "title": "Jeugdjournaal",
+        "start": "2026-12-04T18:00:00.000Z",
+        "end": "2026-12-04T18:20:00.000Z"
       },
       {
-        "title": "Shaun het schaap",
-        "start": "2026-12-04T09:05:00.000Z",
-        "end": "2026-12-04T09:10:00.000Z"
+        "title": "Welkom in de jaren 50",
+        "start": "2026-12-04T18:20:00.000Z",
+        "end": "2026-12-04T18:50:00.000Z"
       },
       {
-        "title": "Zin in Zappelin",
-        "start": "2026-12-04T09:10:00.000Z",
-        "end": "2026-12-04T09:15:00.000Z"
+        "title": "Voetbal - WK-kwalificatieplay-off (v): Nederland - Slovenië",
+        "start": "2026-12-04T18:50:00.000Z",
+        "end": "2026-12-04T19:20:00.000Z"
       },
       {
-        "title": "Hoi Duggee",
-        "start": "2026-12-04T09:15:00.000Z",
-        "end": "2026-12-04T09:20:00.000Z"
+        "title": "Socutera",
+        "start": "2026-12-04T19:20:00.000Z",
+        "end": "2026-12-04T19:30:00.000Z"
       },
       {
-        "title": "Bing",
-        "start": "2026-12-04T09:20:00.000Z",
-        "end": "2026-12-04T09:30:00.000Z"
-      },
-      {
-        "title": "Rita & Krokodil",
-        "start": "2026-12-04T09:30:00.000Z",
-        "end": "2026-12-04T09:35:00.000Z"
-      },
-      {
-        "title": "Splat & Seymour",
-        "start": "2026-12-04T09:35:00.000Z",
-        "end": "2026-12-04T09:39:00.000Z"
-      },
-      {
-        "title": "Masha en de beer: Kinderliedjes",
-        "start": "2026-12-04T09:39:00.000Z",
-        "end": "2026-12-04T09:40:00.000Z"
-      },
-      {
-        "title": "Sesamstraat: 10 voor ...",
-        "start": "2026-12-04T09:40:00.000Z",
-        "end": "2026-12-04T09:45:00.000Z"
-      },
-      {
-        "title": "Wickie de Viking",
-        "start": "2026-12-04T09:45:00.000Z",
-        "end": "2026-12-04T09:55:00.000Z"
-      },
-      {
-        "title": "Mike de ridder",
-        "start": "2026-12-04T09:55:00.000Z",
-        "end": "2026-12-04T10:00:00.000Z"
-      },
-      {
-        "title": "Jojo & Ouma",
-        "start": "2026-12-04T10:00:00.000Z",
-        "end": "2026-12-04T10:10:00.000Z"
-      },
-      {
-        "title": "Molmans",
-        "start": "2026-12-04T10:10:00.000Z",
-        "end": "2026-12-04T10:20:00.000Z"
-      },
-      {
-        "title": "Zing met Zappelin",
-        "start": "2026-12-04T10:20:00.000Z",
-        "end": "2026-12-04T10:30:00.000Z"
-      },
-      {
-        "title": "Ziggy en de zootram",
-        "start": "2026-12-04T10:30:00.000Z",
-        "end": "2026-12-04T10:40:00.000Z"
-      },
-      {
-        "title": "Simon",
-        "start": "2026-12-04T10:40:00.000Z",
-        "end": "2026-12-04T10:45:00.000Z"
-      },
-      {
-        "title": "Babar en de belevenissen van Badou",
-        "start": "2026-12-04T10:45:00.000Z",
-        "end": "2026-12-04T10:55:00.000Z"
-      },
-      {
-        "title": "Moomin vallei",
-        "start": "2026-12-04T10:55:00.000Z",
-        "end": "2026-12-04T10:58:00.000Z"
-      },
-      {
-        "title": "Sneeuwpret",
-        "start": "2026-12-04T10:58:00.000Z",
-        "end": "2026-12-04T11:05:00.000Z"
+        "title": "Till death do us part",
+        "start": "2026-12-04T19:30:00.000Z",
+        "end": "2026-12-04T20:00:00.000Z"
       }
     ],
     "RTL 4": [
       {
-        "title": "RTL Weer",
-        "start": "2026-12-04T08:50:00.000Z",
-        "end": "2026-12-04T08:59:00.000Z"
-      },
-      {
         "title": "RTL Boulevard",
-        "start": "2026-12-04T08:59:00.000Z",
-        "end": "2026-12-04T09:00:00.000Z"
+        "start": "2026-12-04T17:36:00.000Z",
+        "end": "2026-12-04T18:30:00.000Z"
       },
       {
-        "title": "Teleshop 4: Tommy teleshopping",
-        "start": "2026-12-04T09:00:00.000Z",
-        "end": "2026-12-04T09:44:00.000Z"
+        "title": "RTL Nieuws",
+        "start": "2026-12-04T18:30:00.000Z",
+        "end": "2026-12-04T18:54:00.000Z"
       },
       {
-        "title": "Eigen huis & tuin: Lekker leven",
-        "start": "2026-12-04T09:44:00.000Z",
-        "end": "2026-12-04T10:42:00.000Z"
+        "title": "RTL Weer",
+        "start": "2026-12-04T18:54:00.000Z",
+        "end": "2026-12-04T18:55:00.000Z"
       },
       {
-        "title": "Thuis aan tafel",
-        "start": "2026-12-04T10:42:00.000Z",
-        "end": "2026-12-04T11:00:00.000Z"
+        "title": "RTL Weer",
+        "start": "2026-12-04T18:55:00.000Z",
+        "end": "2026-12-04T19:05:00.000Z"
+      },
+      {
+        "title": "Hitster",
+        "start": "2026-12-04T19:05:00.000Z",
+        "end": "2026-12-04T19:08:00.000Z"
+      },
+      {
+        "title": "The voice kids",
+        "start": "2026-12-04T19:08:00.000Z",
+        "end": "2026-12-04T19:59:00.000Z"
       }
     ],
     "RTL 5": [
       {
-        "title": "Teleshop 5: Tommy teleshopping",
-        "start": "2026-12-04T06:58:00.000Z",
-        "end": "2026-12-04T10:00:00.000Z"
+        "title": "The voice kids",
+        "start": "2026-12-04T17:33:00.000Z",
+        "end": "2026-12-04T18:12:00.000Z"
       },
       {
-        "title": "Teleshop 5: Telvero",
-        "start": "2026-12-04T10:00:00.000Z",
-        "end": "2026-12-04T11:58:00.000Z"
+        "title": "Als de brandweer",
+        "start": "2026-12-04T18:12:00.000Z",
+        "end": "2026-12-04T18:57:00.000Z"
+      },
+      {
+        "title": "De Pfaff's",
+        "start": "2026-12-04T18:57:00.000Z",
+        "end": "2026-12-04T19:00:00.000Z"
+      },
+      {
+        "title": "Helden van hier: De traumahelikopter",
+        "start": "2026-12-04T19:00:00.000Z",
+        "end": "2026-12-04T19:27:00.000Z"
+      },
+      {
+        "title": "De douane in actie",
+        "start": "2026-12-04T19:27:00.000Z",
+        "end": "2026-12-04T20:00:00.000Z"
       }
     ],
     "RTL 7": [
       {
-        "title": "Vis tv",
-        "start": "2026-12-04T08:57:00.000Z",
-        "end": "2026-12-04T09:23:00.000Z"
+        "title": "Pawn stars",
+        "start": "2026-12-04T17:48:00.000Z",
+        "end": "2026-12-04T18:04:00.000Z"
       },
       {
-        "title": "Stop! Politie",
-        "start": "2026-12-04T09:23:00.000Z",
-        "end": "2026-12-04T10:19:00.000Z"
+        "title": "Border Security: Australië",
+        "start": "2026-12-04T18:04:00.000Z",
+        "end": "2026-12-04T18:31:00.000Z"
       },
       {
-        "title": "Idioten op de weg",
-        "start": "2026-12-04T10:19:00.000Z",
-        "end": "2026-12-04T10:48:00.000Z"
+        "title": "Border Security: Australië",
+        "start": "2026-12-04T18:31:00.000Z",
+        "end": "2026-12-04T18:35:00.000Z"
       },
       {
-        "title": "Idioten op de weg",
-        "start": "2026-12-04T10:48:00.000Z",
-        "end": "2026-12-04T11:10:00.000Z"
+        "title": "Pawn stars",
+        "start": "2026-12-04T18:35:00.000Z",
+        "end": "2026-12-04T18:59:00.000Z"
+      },
+      {
+        "title": "Border Security: Australië",
+        "start": "2026-12-04T18:59:00.000Z",
+        "end": "2026-12-04T19:26:00.000Z"
+      },
+      {
+        "title": "Madame Web\n                        Actie",
+        "start": "2026-12-04T19:26:00.000Z",
+        "end": "2026-12-04T19:27:00.000Z"
+      },
+      {
+        "title": "Gone Girl\n                        Thriller",
+        "start": "2026-12-04T19:27:00.000Z",
+        "end": "2026-12-04T21:41:00.000Z"
       }
     ],
     "RTL 8": [
       {
-        "title": "Teleshop 8: Telvero",
-        "start": "2026-12-04T05:30:00.000Z",
-        "end": "2026-12-04T10:30:00.000Z"
+        "title": "Mistletoe Match\n                        Romantiek",
+        "start": "2026-12-04T17:33:00.000Z",
+        "end": "2026-12-04T19:00:00.000Z"
       },
       {
-        "title": "Teleshop 8: Telvero",
-        "start": "2026-12-04T10:30:00.000Z",
-        "end": "2026-12-04T12:00:00.000Z"
+        "title": "A Season For Family\n                        Romantiek",
+        "start": "2026-12-04T19:00:00.000Z",
+        "end": "2026-12-04T19:25:00.000Z"
+      },
+      {
+        "title": "Enchanting Christmas\n                        Romantiek",
+        "start": "2026-12-04T19:25:00.000Z",
+        "end": "2026-12-04T20:43:00.000Z"
       }
     ],
     "SBS 6": [
       {
-        "title": "Hart van Nederland",
-        "start": "2026-12-04T08:45:00.000Z",
-        "end": "2026-12-04T09:00:00.000Z"
+        "title": "Lachen om home video's",
+        "start": "2026-12-04T17:27:00.000Z",
+        "end": "2026-12-04T17:57:00.000Z"
       },
       {
-        "title": "Nederland in beeld",
-        "start": "2026-12-04T09:00:00.000Z",
-        "end": "2026-12-04T09:15:00.000Z"
+        "title": "Prijzenjacht",
+        "start": "2026-12-04T17:57:00.000Z",
+        "end": "2026-12-04T18:25:00.000Z"
       },
       {
-        "title": "Hart van Nederland",
-        "start": "2026-12-04T09:15:00.000Z",
-        "end": "2026-12-04T09:27:00.000Z"
+        "title": "De bondgenoten",
+        "start": "2026-12-04T18:25:00.000Z",
+        "end": "2026-12-04T18:31:00.000Z"
       },
       {
-        "title": "Shownieuws",
-        "start": "2026-12-04T09:27:00.000Z",
-        "end": "2026-12-04T09:30:00.000Z"
+        "title": "De bondgenoten",
+        "start": "2026-12-04T18:31:00.000Z",
+        "end": "2026-12-04T18:58:00.000Z"
       },
       {
-        "title": "Techniek maakt toekomst",
-        "start": "2026-12-04T09:30:00.000Z",
-        "end": "2026-12-04T10:00:00.000Z"
+        "title": "Sing with me",
+        "start": "2026-12-04T18:58:00.000Z",
+        "end": "2026-12-04T19:28:00.000Z"
       },
       {
-        "title": "Wij verbouwen",
-        "start": "2026-12-04T10:00:00.000Z",
-        "end": "2026-12-04T10:20:00.000Z"
-      },
-      {
-        "title": "Nieuws van de dag",
-        "start": "2026-12-04T10:20:00.000Z",
-        "end": "2026-12-04T10:30:00.000Z"
-      },
-      {
-        "title": "Een dag in de dierentuin",
-        "start": "2026-12-04T10:30:00.000Z",
-        "end": "2026-12-04T11:00:00.000Z"
+        "title": "Urk!",
+        "start": "2026-12-04T19:28:00.000Z",
+        "end": "2026-12-04T20:33:00.000Z"
       }
     ],
     "NET 5": [
       {
-        "title": "Flo",
-        "start": "2026-12-04T08:45:00.000Z",
-        "end": "2026-12-04T09:16:00.000Z"
+        "title": "Lang leve de liefde XXL",
+        "start": "2026-12-04T17:27:00.000Z",
+        "end": "2026-12-04T17:52:00.000Z"
       },
       {
         "title": "Flo",
-        "start": "2026-12-04T09:16:00.000Z",
-        "end": "2026-12-04T09:46:00.000Z"
+        "start": "2026-12-04T17:52:00.000Z",
+        "end": "2026-12-04T17:58:00.000Z"
       },
       {
-        "title": "Flo",
-        "start": "2026-12-04T09:46:00.000Z",
-        "end": "2026-12-04T10:16:00.000Z"
+        "title": "Lang leve de liefde XXL",
+        "start": "2026-12-04T17:58:00.000Z",
+        "end": "2026-12-04T18:24:00.000Z"
       },
       {
-        "title": "Flo",
-        "start": "2026-12-04T10:16:00.000Z",
-        "end": "2026-12-04T10:23:00.000Z"
+        "title": "MasterChef Australië",
+        "start": "2026-12-04T18:24:00.000Z",
+        "end": "2026-12-04T18:29:00.000Z"
       },
       {
-        "title": "Million dollar listing NY",
-        "start": "2026-12-04T10:23:00.000Z",
-        "end": "2026-12-04T10:46:00.000Z"
+        "title": "Lang leve de liefde XXL",
+        "start": "2026-12-04T18:29:00.000Z",
+        "end": "2026-12-04T19:00:00.000Z"
       },
       {
-        "title": "MasterChef USA junior Kerst",
-        "start": "2026-12-04T10:46:00.000Z",
-        "end": "2026-12-04T11:19:00.000Z"
+        "title": "NCIS: Sydney",
+        "start": "2026-12-04T19:00:00.000Z",
+        "end": "2026-12-04T19:27:00.000Z"
+      },
+      {
+        "title": "Mistletoe murders",
+        "start": "2026-12-04T19:27:00.000Z",
+        "end": "2026-12-04T19:56:00.000Z"
       }
     ],
     "Veronica": [
       {
-        "title": "Pause",
-        "start": "2026-12-04T01:57:00.000Z",
-        "end": "2026-12-04T17:00:00.000Z"
+        "title": "Two and a half men",
+        "start": "2026-12-04T17:43:00.000Z",
+        "end": "2026-12-04T18:04:00.000Z"
+      },
+      {
+        "title": "Brandweer 010",
+        "start": "2026-12-04T18:04:00.000Z",
+        "end": "2026-12-04T18:08:00.000Z"
+      },
+      {
+        "title": "Two and a half men",
+        "start": "2026-12-04T18:08:00.000Z",
+        "end": "2026-12-04T18:35:00.000Z"
+      },
+      {
+        "title": "The big bang theory",
+        "start": "2026-12-04T18:35:00.000Z",
+        "end": "2026-12-04T19:00:00.000Z"
+      },
+      {
+        "title": "The grand tour",
+        "start": "2026-12-04T19:00:00.000Z",
+        "end": "2026-12-04T19:01:00.000Z"
+      },
+      {
+        "title": "The big bang theory",
+        "start": "2026-12-04T19:01:00.000Z",
+        "end": "2026-12-04T19:25:00.000Z"
+      },
+      {
+        "title": "Brandweer 010",
+        "start": "2026-12-04T19:25:00.000Z",
+        "end": "2026-12-04T20:22:00.000Z"
       }
     ],
     "BBC News": [
       {
-        "title": "Global eye",
-        "start": "2026-12-04T08:30:00.000Z",
-        "end": "2026-12-04T09:00:00.000Z"
+        "title": "BBC Focus on Africa",
+        "start": "2026-12-04T17:30:00.000Z",
+        "end": "2026-12-04T18:00:00.000Z"
       },
       {
         "title": "BBC news",
-        "start": "2026-12-04T09:00:00.000Z",
-        "end": "2026-12-04T09:30:00.000Z"
+        "start": "2026-12-04T18:00:00.000Z",
+        "end": "2026-12-04T18:30:00.000Z"
+      },
+      {
+        "title": "Tech Now",
+        "start": "2026-12-04T18:30:00.000Z",
+        "end": "2026-12-04T19:00:00.000Z"
       },
       {
         "title": "BBC news",
-        "start": "2026-12-04T09:30:00.000Z",
-        "end": "2026-12-04T09:55:00.000Z"
+        "start": "2026-12-04T19:00:00.000Z",
+        "end": "2026-12-04T19:30:00.000Z"
       },
       {
         "title": "The travel show",
-        "start": "2026-12-04T09:55:00.000Z",
-        "end": "2026-12-04T10:00:00.000Z"
-      },
-      {
-        "title": "BBC news",
-        "start": "2026-12-04T10:00:00.000Z",
-        "end": "2026-12-04T10:30:00.000Z"
-      },
-      {
-        "title": "Talking Business",
-        "start": "2026-12-04T10:30:00.000Z",
-        "end": "2026-12-04T11:00:00.000Z"
+        "start": "2026-12-04T19:30:00.000Z",
+        "end": "2026-12-04T19:55:00.000Z"
       }
     ],
     "CNN": [
       {
-        "title": "World Sport",
-        "start": "2026-12-04T08:45:00.000Z",
-        "end": "2026-12-04T09:00:00.000Z"
+        "title": "Marketplace Africa",
+        "start": "2026-12-04T17:45:00.000Z",
+        "end": "2026-12-04T18:00:00.000Z"
       },
       {
         "title": "CNN Newsroom",
-        "start": "2026-12-04T09:00:00.000Z",
-        "end": "2026-12-04T09:30:00.000Z"
-      },
-      {
-        "title": "CNN Creators",
-        "start": "2026-12-04T09:30:00.000Z",
-        "end": "2026-12-04T10:00:00.000Z"
+        "start": "2026-12-04T18:00:00.000Z",
+        "end": "2026-12-04T19:00:00.000Z"
       },
       {
         "title": "CNN Newsroom",
-        "start": "2026-12-04T10:00:00.000Z",
-        "end": "2026-12-04T11:00:00.000Z"
+        "start": "2026-12-04T19:00:00.000Z",
+        "end": "2026-12-04T20:00:00.000Z"
       }
     ]
   }
