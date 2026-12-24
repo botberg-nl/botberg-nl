@@ -1,374 +1,184 @@
 {
-  "generated": "2026-12-23T20:51:36.315Z",
+  "generated": "2026-12-24T01:08:52.155Z",
   "windowHours": 2,
   "channels": {
     "NPO 1": [
       {
-        "title": "De grote Top 2000 quiz",
-        "start": "2026-12-23T20:50:00.000Z",
-        "end": "2026-12-23T21:30:00.000Z"
+        "title": "NOS Journaal",
+        "start": "2026-12-24T01:05:00.000Z",
+        "end": "2026-12-24T01:25:00.000Z"
       },
       {
-        "title": "Pauw & De Wit",
-        "start": "2026-12-23T21:30:00.000Z",
-        "end": "2026-12-23T21:50:00.000Z"
+        "title": "EenVandaag",
+        "start": "2026-12-24T01:25:00.000Z",
+        "end": "2026-12-24T01:50:00.000Z"
       },
       {
         "title": "NOS Journaal",
-        "start": "2026-12-23T21:50:00.000Z",
-        "end": "2026-12-23T22:10:00.000Z"
-      },
-      {
-        "title": "Openingsshow Top 2000",
-        "start": "2026-12-23T22:10:00.000Z",
-        "end": "2026-12-23T22:25:00.000Z"
+        "start": "2026-12-24T01:50:00.000Z",
+        "end": "2026-12-24T01:55:00.000Z"
       },
       {
         "title": "NOS Journaal",
-        "start": "2026-12-23T22:25:00.000Z",
-        "end": "2026-12-23T22:50:00.000Z"
+        "start": "2026-12-24T01:55:00.000Z",
+        "end": "2026-12-24T02:10:00.000Z"
       },
       {
-        "title": "De grote Top 2000 quiz",
-        "start": "2026-12-23T22:50:00.000Z",
-        "end": "2026-12-23T23:00:00.000Z"
+        "title": "NOS Journaal",
+        "start": "2026-12-24T02:10:00.000Z",
+        "end": "2026-12-24T02:15:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-12-24T02:15:00.000Z",
+        "end": "2026-12-24T02:40:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-12-24T02:40:00.000Z",
+        "end": "2026-12-24T04:50:00.000Z"
       }
     ],
     "NPO 2": [
       {
-        "title": "In godsnaam",
-        "start": "2026-12-23T20:05:00.000Z",
-        "end": "2026-12-23T21:00:00.000Z"
-      },
-      {
-        "title": "NOS Journaal",
-        "start": "2026-12-23T21:00:00.000Z",
-        "end": "2026-12-23T21:20:00.000Z"
-      },
-      {
-        "title": "Kerstconcert NPO Klassiek",
-        "start": "2026-12-23T21:20:00.000Z",
-        "end": "2026-12-23T21:40:00.000Z"
-      },
-      {
-        "title": "De verwondering",
-        "start": "2026-12-23T21:40:00.000Z",
-        "end": "2026-12-23T22:00:00.000Z"
-      },
-      {
-        "title": "Kerstnachtmis Laren",
-        "start": "2026-12-23T22:00:00.000Z",
-        "end": "2026-12-23T22:10:00.000Z"
-      },
-      {
-        "title": "NPO Doc: Gebroken hart",
-        "start": "2026-12-23T22:10:00.000Z",
-        "end": "2026-12-23T22:45:00.000Z"
-      },
-      {
-        "title": "Pauscast",
-        "start": "2026-12-23T22:45:00.000Z",
-        "end": "2026-12-23T22:55:00.000Z"
+        "title": "De nachtzoen",
+        "start": "2026-12-24T00:30:00.000Z",
+        "end": "2026-12-24T05:00:00.000Z"
       }
     ],
     "NPO 3": [
       {
-        "title": "Toppers Christmas party of the year 2025",
-        "start": "2026-12-23T20:05:00.000Z",
-        "end": "2026-12-23T21:00:00.000Z"
-      },
-      {
-        "title": "3FM Serious Request live",
-        "start": "2026-12-23T21:00:00.000Z",
-        "end": "2026-12-23T21:05:00.000Z"
-      },
-      {
-        "title": "3FM Serious Request live",
-        "start": "2026-12-23T21:05:00.000Z",
-        "end": "2026-12-23T21:50:00.000Z"
-      },
-      {
-        "title": "Klikbeet eindejaarspecial",
-        "start": "2026-12-23T21:50:00.000Z",
-        "end": "2026-12-23T22:00:00.000Z"
-      },
-      {
-        "title": "3FM Serious Request live",
-        "start": "2026-12-23T22:00:00.000Z",
-        "end": "2026-12-23T22:05:00.000Z"
-      },
-      {
-        "title": "3FM Serious Request live",
-        "start": "2026-12-23T22:05:00.000Z",
-        "end": "2026-12-23T22:50:00.000Z"
-      },
-      {
-        "title": "Openingsshow Top 2000",
-        "start": "2026-12-23T22:50:00.000Z",
-        "end": "2026-12-23T23:00:00.000Z"
+        "title": "NPO Radio 2 Top 2000",
+        "start": "2026-12-23T23:00:00.000Z",
+        "end": "2026-12-24T05:05:00.000Z"
       }
     ],
     "RTL 4": [
       {
-        "title": "All you need is love kerstspecial",
-        "start": "2026-12-23T19:32:00.000Z",
-        "end": "2026-12-23T21:07:00.000Z"
+        "title": "Teleshop 4: Tommy teleshopping",
+        "start": "2026-12-24T01:05:00.000Z",
+        "end": "2026-12-24T01:20:00.000Z"
       },
       {
-        "title": "Renze",
-        "start": "2026-12-23T21:07:00.000Z",
-        "end": "2026-12-23T21:58:00.000Z"
-      },
-      {
-        "title": "RTL Nieuws",
-        "start": "2026-12-23T21:58:00.000Z",
-        "end": "2026-12-23T22:06:00.000Z"
-      },
-      {
-        "title": "RTL Nieuws",
-        "start": "2026-12-23T22:06:00.000Z",
-        "end": "2026-12-23T22:16:00.000Z"
-      },
-      {
-        "title": "RTL Weer",
-        "start": "2026-12-23T22:16:00.000Z",
-        "end": "2026-12-23T22:20:00.000Z"
-      },
-      {
-        "title": "Kerst met de Meilandjes",
-        "start": "2026-12-23T22:20:00.000Z",
-        "end": "2026-12-23T22:23:00.000Z"
-      },
-      {
-        "title": "RTL Weer",
-        "start": "2026-12-23T22:23:00.000Z",
-        "end": "2026-12-23T22:29:00.000Z"
-      },
-      {
-        "title": "Renze",
-        "start": "2026-12-23T22:29:00.000Z",
-        "end": "2026-12-23T22:30:00.000Z"
-      },
-      {
-        "title": "Renze",
-        "start": "2026-12-23T22:30:00.000Z",
-        "end": "2026-12-23T23:29:00.000Z"
+        "title": "Teleshop 4: Tommy teleshopping",
+        "start": "2026-12-24T01:20:00.000Z",
+        "end": "2026-12-24T04:57:00.000Z"
       }
     ],
     "RTL 5": [
       {
-        "title": "KL24/7",
-        "start": "2026-12-23T19:28:00.000Z",
-        "end": "2026-12-23T21:00:00.000Z"
+        "title": "Teleshop 5: Tommy teleshopping",
+        "start": "2026-12-24T00:48:00.000Z",
+        "end": "2026-12-24T01:10:00.000Z"
       },
       {
-        "title": "112 vandaag",
-        "start": "2026-12-23T21:00:00.000Z",
-        "end": "2026-12-23T21:23:00.000Z"
-      },
-      {
-        "title": "RTL Weer",
-        "start": "2026-12-23T21:23:00.000Z",
-        "end": "2026-12-23T21:27:00.000Z"
-      },
-      {
-        "title": "Als de brandweer",
-        "start": "2026-12-23T21:27:00.000Z",
-        "end": "2026-12-23T22:18:00.000Z"
-      },
-      {
-        "title": "24 uur in de ER",
-        "start": "2026-12-23T22:18:00.000Z",
-        "end": "2026-12-23T22:19:00.000Z"
-      },
-      {
-        "title": "24 uur in de ER",
-        "start": "2026-12-23T22:19:00.000Z",
-        "end": "2026-12-23T22:20:00.000Z"
-      },
-      {
-        "title": "24 uur in de ER",
-        "start": "2026-12-23T22:20:00.000Z",
-        "end": "2026-12-23T23:25:00.000Z"
+        "title": "Teleshop 5: Tommy teleshopping",
+        "start": "2026-12-24T01:10:00.000Z",
+        "end": "2026-12-24T04:30:00.000Z"
       }
     ],
     "RTL 7": [
       {
-        "title": "Die Hard 2\n                        Actie",
-        "start": "2026-12-23T19:27:00.000Z",
-        "end": "2026-12-23T21:39:00.000Z"
+        "title": "Teleshop",
+        "start": "2026-12-24T00:35:00.000Z",
+        "end": "2026-12-24T01:10:00.000Z"
       },
       {
-        "title": "The Legend of Zorro\n                        Avontuur",
-        "start": "2026-12-23T21:39:00.000Z",
-        "end": "2026-12-23T21:58:00.000Z"
-      },
-      {
-        "title": "Double Team\n                        Actie",
-        "start": "2026-12-23T21:58:00.000Z",
-        "end": "2026-12-23T22:09:00.000Z"
-      },
-      {
-        "title": "Road House\n                        Actie",
-        "start": "2026-12-23T22:09:00.000Z",
-        "end": "2026-12-23T23:54:00.000Z"
+        "title": "Teleshop",
+        "start": "2026-12-24T01:10:00.000Z",
+        "end": "2026-12-24T04:59:00.000Z"
       }
     ],
     "RTL 8": [
       {
-        "title": "Exes of Christmas Past\n                        Komedie",
-        "start": "2026-12-23T19:25:00.000Z",
-        "end": "2026-12-23T21:09:00.000Z"
+        "title": "Teleshop 8: Telvero",
+        "start": "2026-12-24T01:01:00.000Z",
+        "end": "2026-12-24T02:12:00.000Z"
       },
       {
-        "title": "Catch Me If You Claus\n                        Romantiek",
-        "start": "2026-12-23T21:09:00.000Z",
-        "end": "2026-12-23T21:11:00.000Z"
-      },
-      {
-        "title": "To All a Good Night\n                        Romantiek",
-        "start": "2026-12-23T21:11:00.000Z",
-        "end": "2026-12-23T22:57:00.000Z"
+        "title": "Candy Cane Candidate\n                        Romantiek",
+        "start": "2026-12-24T02:12:00.000Z",
+        "end": "2026-12-24T03:36:00.000Z"
       }
     ],
     "SBS 6": [
       {
-        "title": "De Oranjewinter",
-        "start": "2026-12-23T20:37:00.000Z",
-        "end": "2026-12-23T21:33:00.000Z"
-      },
-      {
         "title": "Hart van Nederland",
-        "start": "2026-12-23T21:33:00.000Z",
-        "end": "2026-12-23T21:41:00.000Z"
-      },
-      {
-        "title": "Hart van Nederland",
-        "start": "2026-12-23T21:41:00.000Z",
-        "end": "2026-12-23T21:52:00.000Z"
-      },
-      {
-        "title": "Shownieuws",
-        "start": "2026-12-23T21:52:00.000Z",
-        "end": "2026-12-23T22:00:00.000Z"
-      },
-      {
-        "title": "Shownieuws",
-        "start": "2026-12-23T22:00:00.000Z",
-        "end": "2026-12-23T22:22:00.000Z"
-      },
-      {
-        "title": "De bondgenoten",
-        "start": "2026-12-23T22:22:00.000Z",
-        "end": "2026-12-23T22:30:00.000Z"
-      },
-      {
-        "title": "De bondgenoten",
-        "start": "2026-12-23T22:30:00.000Z",
-        "end": "2026-12-23T23:11:00.000Z"
+        "start": "2026-12-24T00:40:00.000Z",
+        "end": "2026-12-24T05:00:00.000Z"
       }
     ],
     "NET 5": [
       {
-        "title": "Harry Potter and the Chamber of Secrets\n                        Fantasy",
-        "start": "2026-12-23T19:27:00.000Z",
-        "end": "2026-12-23T22:18:00.000Z"
+        "title": "Loop: Hart van Nederland",
+        "start": "2026-12-24T00:24:00.000Z",
+        "end": "2026-12-24T01:09:00.000Z"
       },
       {
-        "title": "Krampus\n                        Komedie",
-        "start": "2026-12-23T22:18:00.000Z",
-        "end": "2026-12-23T22:37:00.000Z"
+        "title": "Loop: Hart van Nederland",
+        "start": "2026-12-24T01:09:00.000Z",
+        "end": "2026-12-24T01:17:00.000Z"
       },
       {
-        "title": "Fantastic Beasts and Where to Find Them\n                        Avontuur",
-        "start": "2026-12-23T22:37:00.000Z",
-        "end": "2026-12-23T22:45:00.000Z"
+        "title": "House rules Australië",
+        "start": "2026-12-24T01:17:00.000Z",
+        "end": "2026-12-24T02:05:00.000Z"
       },
       {
-        "title": "Fantastic Beasts: The Crimes of Grindelwald\n                        Avontuur",
-        "start": "2026-12-23T22:45:00.000Z",
-        "end": "2026-12-24T00:06:00.000Z"
+        "title": "Loop: Hart van Nederland",
+        "start": "2026-12-24T02:05:00.000Z",
+        "end": "2026-12-24T04:57:00.000Z"
       }
     ],
     "Veronica": [
       {
-        "title": "Violent Night\n                        Actie",
-        "start": "2026-12-23T19:25:00.000Z",
-        "end": "2026-12-23T21:29:00.000Z"
-      },
-      {
-        "title": "Gremlins\n                        Fantasy",
-        "start": "2026-12-23T21:29:00.000Z",
-        "end": "2026-12-23T21:39:00.000Z"
-      },
-      {
-        "title": "Gremlins 2: The New Batch\n                        Fantasy",
-        "start": "2026-12-23T21:39:00.000Z",
-        "end": "2026-12-23T21:50:00.000Z"
-      },
-      {
-        "title": "Journey 2: The Mysterious Island\n                        Avontuur",
-        "start": "2026-12-23T21:50:00.000Z",
-        "end": "2026-12-23T23:35:00.000Z"
+        "title": "Pause",
+        "start": "2026-12-24T01:03:00.000Z",
+        "end": "2026-12-24T01:33:00.000Z"
       }
     ],
     "BBC News": [
       {
-        "title": "Path to the Presidency",
-        "start": "2026-12-23T20:30:00.000Z",
-        "end": "2026-12-23T21:00:00.000Z"
+        "title": "BBC news",
+        "start": "2026-12-24T01:00:00.000Z",
+        "end": "2026-12-24T01:30:00.000Z"
+      },
+      {
+        "title": "China's Greatest Treasures",
+        "start": "2026-12-24T01:30:00.000Z",
+        "end": "2026-12-24T02:00:00.000Z"
       },
       {
         "title": "BBC news",
-        "start": "2026-12-23T21:00:00.000Z",
-        "end": "2026-12-23T21:30:00.000Z"
+        "start": "2026-12-24T02:00:00.000Z",
+        "end": "2026-12-24T02:30:00.000Z"
+      },
+      {
+        "title": "Racing on the Edge",
+        "start": "2026-12-24T02:30:00.000Z",
+        "end": "2026-12-24T03:00:00.000Z"
       },
       {
         "title": "BBC news",
-        "start": "2026-12-23T21:30:00.000Z",
-        "end": "2026-12-23T21:55:00.000Z"
-      },
-      {
-        "title": "The SpeciaList",
-        "start": "2026-12-23T21:55:00.000Z",
-        "end": "2026-12-23T22:00:00.000Z"
-      },
-      {
-        "title": "BBC news",
-        "start": "2026-12-23T22:00:00.000Z",
-        "end": "2026-12-23T22:30:00.000Z"
-      },
-      {
-        "title": "The Climate Question",
-        "start": "2026-12-23T22:30:00.000Z",
-        "end": "2026-12-23T23:00:00.000Z"
+        "start": "2026-12-24T03:00:00.000Z",
+        "end": "2026-12-24T03:30:00.000Z"
       }
     ],
     "CNN": [
       {
-        "title": "Dolly Parton: The Songs That Shaped Us",
-        "start": "2026-12-23T20:00:00.000Z",
-        "end": "2026-12-23T21:30:00.000Z"
+        "title": "The Whole Story with Anderson Cooper",
+        "start": "2026-12-24T01:00:00.000Z",
+        "end": "2026-12-24T02:00:00.000Z"
       },
       {
-        "title": "Quest Means Business",
-        "start": "2026-12-23T21:30:00.000Z",
-        "end": "2026-12-23T21:45:00.000Z"
+        "title": "CNN Heroes",
+        "start": "2026-12-24T02:00:00.000Z",
+        "end": "2026-12-24T03:00:00.000Z"
       },
       {
-        "title": "CNN Marketplace Europe",
-        "start": "2026-12-23T21:45:00.000Z",
-        "end": "2026-12-23T22:00:00.000Z"
-      },
-      {
-        "title": "Mission Tiger",
-        "start": "2026-12-23T22:00:00.000Z",
-        "end": "2026-12-23T22:30:00.000Z"
-      },
-      {
-        "title": "World Sport",
-        "start": "2026-12-23T22:30:00.000Z",
-        "end": "2026-12-23T23:00:00.000Z"
+        "title": "The Last Laugh: Stephen Colbert",
+        "start": "2026-12-24T03:00:00.000Z",
+        "end": "2026-12-24T04:00:00.000Z"
       }
     ]
   }
