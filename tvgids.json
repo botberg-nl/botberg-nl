@@ -1,414 +1,414 @@
 {
-  "generated": "2026-12-31T15:57:44.561Z",
+  "generated": "2026-12-31T21:45:26.759Z",
   "windowHours": 2,
   "channels": {
     "NPO 1": [
       {
-        "title": "47ste circusfestival van Monte Carlo",
-        "start": "2026-12-31T15:50:00.000Z",
-        "end": "2026-12-31T16:30:00.000Z"
-      },
-      {
-        "title": "Journaal in makkelijke taal",
-        "start": "2026-12-31T16:30:00.000Z",
-        "end": "2026-12-31T16:40:00.000Z"
-      },
-      {
-        "title": "NOS Journaal regio",
-        "start": "2026-12-31T16:40:00.000Z",
-        "end": "2026-12-31T16:45:00.000Z"
-      },
-      {
-        "title": "Kook mee met MAX",
-        "start": "2026-12-31T16:45:00.000Z",
-        "end": "2026-12-31T17:00:00.000Z"
+        "title": "Claudia de Breij: Oudejaarsconference 2026",
+        "start": "2026-12-31T21:00:00.000Z",
+        "end": "2026-12-31T22:20:00.000Z"
       },
       {
         "title": "NOS Journaal",
-        "start": "2026-12-31T17:00:00.000Z",
-        "end": "2026-12-31T17:15:00.000Z"
+        "start": "2026-12-31T22:20:00.000Z",
+        "end": "2026-12-31T22:30:00.000Z"
       },
       {
-        "title": "Bert & breakfast",
-        "start": "2026-12-31T17:15:00.000Z",
-        "end": "2026-12-31T17:50:00.000Z"
+        "title": "Grand Hotel aan Zee",
+        "start": "2026-12-31T22:30:00.000Z",
+        "end": "2026-12-31T22:35:00.000Z"
       },
       {
-        "title": "KvWeetjes",
-        "start": "2026-12-31T17:50:00.000Z",
-        "end": "2026-12-31T18:05:00.000Z"
+        "title": "Het nationale aftelmoment - Sneak preview",
+        "start": "2026-12-31T22:35:00.000Z",
+        "end": "2026-12-31T22:45:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-12-31T22:45:00.000Z",
+        "end": "2026-12-31T22:50:00.000Z"
+      },
+      {
+        "title": "Het nationale aftelmoment bij Muziekfeest van het jaar",
+        "start": "2026-12-31T22:50:00.000Z",
+        "end": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "Muziekfeest van het jaar 2026",
+        "start": "2026-12-31T23:00:00.000Z",
+        "end": "2026-12-31T23:15:00.000Z"
+      },
+      {
+        "title": "Top 2000 a gogo",
+        "start": "2026-12-31T23:15:00.000Z",
+        "end": "2026-12-31T23:35:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2026-12-31T23:35:00.000Z",
+        "end": "2026-12-31T23:50:00.000Z"
       }
     ],
     "NPO 2": [
       {
-        "title": "Zappbios: De gelaarsde poes\n                        Musical",
-        "start": "2026-12-31T14:30:00.000Z",
-        "end": "2026-12-31T16:05:00.000Z"
+        "title": "Ahoy zingt De Nijs",
+        "start": "2026-12-31T21:45:00.000Z",
+        "end": "2026-12-31T22:15:00.000Z"
       },
       {
-        "title": "Het grote Junior Songfestival concert",
-        "start": "2026-12-31T16:05:00.000Z",
-        "end": "2026-12-31T16:10:00.000Z"
+        "title": "Ludwig",
+        "start": "2026-12-31T22:15:00.000Z",
+        "end": "2026-12-31T22:40:00.000Z"
       },
       {
-        "title": "Taarten van Babel",
-        "start": "2026-12-31T16:10:00.000Z",
-        "end": "2026-12-31T16:35:00.000Z"
+        "title": "Pauscast",
+        "start": "2026-12-31T22:40:00.000Z",
+        "end": "2026-12-31T22:50:00.000Z"
       },
       {
-        "title": "Poesjes",
-        "start": "2026-12-31T16:35:00.000Z",
-        "end": "2026-12-31T16:45:00.000Z"
+        "title": "De Avond van de Filmmuziek",
+        "start": "2026-12-31T22:50:00.000Z",
+        "end": "2026-12-31T23:10:00.000Z"
       },
       {
-        "title": "Het grote Junior Songfestival concert",
-        "start": "2026-12-31T16:45:00.000Z",
-        "end": "2026-12-31T16:50:00.000Z"
+        "title": "De nachtzoen",
+        "start": "2026-12-31T23:10:00.000Z",
+        "end": "2026-12-31T23:20:00.000Z"
       },
       {
-        "title": "De proefkeuken",
-        "start": "2026-12-31T16:50:00.000Z",
-        "end": "2026-12-31T17:25:00.000Z"
-      },
-      {
-        "title": "De faker feestmaand",
-        "start": "2026-12-31T17:25:00.000Z",
-        "end": "2026-12-31T17:45:00.000Z"
-      },
-      {
-        "title": "Het klokhuis",
-        "start": "2026-12-31T17:45:00.000Z",
-        "end": "2026-12-31T18:00:00.000Z"
+        "title": "Nieuwjaarsconcert",
+        "start": "2026-12-31T23:20:00.000Z",
+        "end": "2026-12-31T23:55:00.000Z"
       }
     ],
     "NPO 3": [
       {
-        "title": "The split",
-        "start": "2026-12-31T15:35:00.000Z",
-        "end": "2026-12-31T16:00:00.000Z"
+        "title": "Freddie Mercury: The final act",
+        "start": "2026-12-31T21:20:00.000Z",
+        "end": "2026-12-31T22:00:00.000Z"
       },
       {
         "title": "NPO Radio 2 Top 2000",
-        "start": "2026-12-31T16:00:00.000Z",
-        "end": "2026-12-31T16:05:00.000Z"
+        "start": "2026-12-31T22:00:00.000Z",
+        "end": "2026-12-31T22:05:00.000Z"
       },
       {
         "title": "NPO Radio 2 Top 2000",
-        "start": "2026-12-31T16:05:00.000Z",
-        "end": "2026-12-31T16:30:00.000Z"
+        "start": "2026-12-31T22:05:00.000Z",
+        "end": "2026-12-31T22:55:00.000Z"
       },
       {
-        "title": "Boerderij Van Dorst kerstspecial",
-        "start": "2026-12-31T16:30:00.000Z",
-        "end": "2026-12-31T17:00:00.000Z"
-      },
-      {
-        "title": "NPO Radio 2 Top 2000",
-        "start": "2026-12-31T17:00:00.000Z",
-        "end": "2026-12-31T17:05:00.000Z"
+        "title": "Klikbeet eindejaarspecial",
+        "start": "2026-12-31T22:55:00.000Z",
+        "end": "2026-12-31T23:00:00.000Z"
       },
       {
         "title": "NPO Radio 2 Top 2000",
-        "start": "2026-12-31T17:05:00.000Z",
-        "end": "2026-12-31T17:25:00.000Z"
+        "start": "2026-12-31T23:00:00.000Z",
+        "end": "2026-12-31T23:20:00.000Z"
       },
       {
-        "title": "NBE Nieuwjaarsconcert 2027: The roaring twenties",
-        "start": "2026-12-31T17:25:00.000Z",
-        "end": "2026-12-31T18:00:00.000Z"
+        "title": "Queen - Live in Boedapest 1986",
+        "start": "2026-12-31T23:20:00.000Z",
+        "end": "2027-01-01T00:00:00.000Z"
       }
     ],
     "RTL 4": [
       {
-        "title": "De wereld van Plopsa",
-        "start": "2026-12-31T15:55:00.000Z",
-        "end": "2026-12-31T16:28:00.000Z"
-      },
-      {
-        "title": "Thuis aan tafel",
-        "start": "2026-12-31T16:28:00.000Z",
-        "end": "2026-12-31T16:29:00.000Z"
-      },
-      {
-        "title": "Thuis aan tafel",
-        "start": "2026-12-31T16:29:00.000Z",
-        "end": "2026-12-31T17:00:00.000Z"
+        "title": "Stars on stage Oud & Nieuw-special",
+        "start": "2026-12-31T20:57:00.000Z",
+        "end": "2026-12-31T21:48:00.000Z"
       },
       {
         "title": "RTL Nieuws",
-        "start": "2026-12-31T17:00:00.000Z",
-        "end": "2026-12-31T17:16:00.000Z"
-      },
-      {
-        "title": "EditieNL",
-        "start": "2026-12-31T17:16:00.000Z",
-        "end": "2026-12-31T17:17:00.000Z"
-      },
-      {
-        "title": "EditieNL",
-        "start": "2026-12-31T17:17:00.000Z",
-        "end": "2026-12-31T17:32:00.000Z"
+        "start": "2026-12-31T21:48:00.000Z",
+        "end": "2026-12-31T22:00:00.000Z"
       },
       {
         "title": "RTL Weer",
-        "start": "2026-12-31T17:32:00.000Z",
-        "end": "2026-12-31T17:33:00.000Z"
+        "start": "2026-12-31T22:00:00.000Z",
+        "end": "2026-12-31T22:07:00.000Z"
       },
       {
-        "title": "RTL Weer",
-        "start": "2026-12-31T17:33:00.000Z",
-        "end": "2026-12-31T17:34:00.000Z"
-      },
-      {
-        "title": "Zorg dat je het weet!",
-        "start": "2026-12-31T17:34:00.000Z",
-        "end": "2026-12-31T17:35:00.000Z"
+        "title": "Welmoed",
+        "start": "2026-12-31T22:07:00.000Z",
+        "end": "2026-12-31T22:42:00.000Z"
       },
       {
         "title": "RTL Boulevard",
-        "start": "2026-12-31T17:35:00.000Z",
-        "end": "2026-12-31T18:30:00.000Z"
+        "start": "2026-12-31T22:42:00.000Z",
+        "end": "2026-12-31T22:55:00.000Z"
+      },
+      {
+        "title": "De nationale Oud & Nieuw klok",
+        "start": "2026-12-31T22:55:00.000Z",
+        "end": "2026-12-31T23:01:00.000Z"
+      },
+      {
+        "title": "RTL Boulevard",
+        "start": "2026-12-31T23:01:00.000Z",
+        "end": "2026-12-31T23:13:00.000Z"
+      },
+      {
+        "title": "Vrienden van Amstel Live 2026",
+        "start": "2026-12-31T23:13:00.000Z",
+        "end": "2026-12-31T23:25:00.000Z"
+      },
+      {
+        "title": "EditieNL",
+        "start": "2026-12-31T23:25:00.000Z",
+        "end": "2026-12-31T23:46:00.000Z"
       }
     ],
     "RTL 5": [
       {
-        "title": "Teleshop 5: Telvero",
-        "start": "2026-12-31T13:40:00.000Z",
-        "end": "2026-12-31T16:00:00.000Z"
+        "title": "Qmusic Foute Party - The Big One 2026",
+        "start": "2026-12-31T21:45:00.000Z",
+        "end": "2026-12-31T22:05:00.000Z"
       },
       {
-        "title": "De mooiste wegen",
-        "start": "2026-12-31T16:00:00.000Z",
-        "end": "2026-12-31T16:23:00.000Z"
+        "title": "24 uur in de ER",
+        "start": "2026-12-31T22:05:00.000Z",
+        "end": "2026-12-31T22:55:00.000Z"
       },
       {
-        "title": "Stop! Politie UK",
-        "start": "2026-12-31T16:23:00.000Z",
-        "end": "2026-12-31T16:34:00.000Z"
-      },
-      {
-        "title": "112 vandaag",
-        "start": "2026-12-31T16:34:00.000Z",
-        "end": "2026-12-31T17:02:00.000Z"
-      },
-      {
-        "title": "KL24/7",
-        "start": "2026-12-31T17:02:00.000Z",
-        "end": "2026-12-31T17:21:00.000Z"
+        "title": "De nationale Oud & Nieuw klok",
+        "start": "2026-12-31T22:55:00.000Z",
+        "end": "2026-12-31T23:06:00.000Z"
       },
       {
         "title": "Stop! Politie UK",
-        "start": "2026-12-31T17:21:00.000Z",
-        "end": "2026-12-31T18:12:00.000Z"
+        "start": "2026-12-31T23:06:00.000Z",
+        "end": "2026-12-31T23:10:00.000Z"
+      },
+      {
+        "title": "Qmusic Foute Party - The Big One 2026",
+        "start": "2026-12-31T23:10:00.000Z",
+        "end": "2026-12-31T23:40:00.000Z"
+      },
+      {
+        "title": "Stop! Politie UK",
+        "start": "2026-12-31T23:40:00.000Z",
+        "end": "2027-01-01T00:11:00.000Z"
       }
     ],
     "RTL 7": [
       {
-        "title": "Pawn stars",
-        "start": "2026-12-31T15:40:00.000Z",
-        "end": "2026-12-31T16:01:00.000Z"
+        "title": "New Kids nitro\n                        Actiekomedie",
+        "start": "2026-12-31T21:10:00.000Z",
+        "end": "2026-12-31T22:34:00.000Z"
+      },
+      {
+        "title": "Snollebollekes live in concert",
+        "start": "2026-12-31T22:34:00.000Z",
+        "end": "2026-12-31T22:49:00.000Z"
       },
       {
         "title": "Pawn stars",
-        "start": "2026-12-31T16:01:00.000Z",
-        "end": "2026-12-31T16:24:00.000Z"
+        "start": "2026-12-31T22:49:00.000Z",
+        "end": "2026-12-31T22:55:00.000Z"
+      },
+      {
+        "title": "De nationale Oud & Nieuw klok",
+        "start": "2026-12-31T22:55:00.000Z",
+        "end": "2026-12-31T23:10:00.000Z"
+      },
+      {
+        "title": "Snollebollekes live in concert",
+        "start": "2026-12-31T23:10:00.000Z",
+        "end": "2026-12-31T23:16:00.000Z"
+      },
+      {
+        "title": "Mr. Bean",
+        "start": "2026-12-31T23:16:00.000Z",
+        "end": "2026-12-31T23:38:00.000Z"
       },
       {
         "title": "Pawn stars",
-        "start": "2026-12-31T16:24:00.000Z",
-        "end": "2026-12-31T16:47:00.000Z"
+        "start": "2026-12-31T23:38:00.000Z",
+        "end": "2026-12-31T23:44:00.000Z"
       },
       {
-        "title": "Pawn stars",
-        "start": "2026-12-31T16:47:00.000Z",
-        "end": "2026-12-31T17:10:00.000Z"
-      },
-      {
-        "title": "Pawn stars",
-        "start": "2026-12-31T17:10:00.000Z",
-        "end": "2026-12-31T17:14:00.000Z"
-      },
-      {
-        "title": "Pawn stars",
-        "start": "2026-12-31T17:14:00.000Z",
-        "end": "2026-12-31T17:29:00.000Z"
-      },
-      {
-        "title": "Pawn stars",
-        "start": "2026-12-31T17:29:00.000Z",
-        "end": "2026-12-31T17:40:00.000Z"
-      },
-      {
-        "title": "Pawn stars",
-        "start": "2026-12-31T17:40:00.000Z",
-        "end": "2026-12-31T18:12:00.000Z"
+        "title": "Teleshop",
+        "start": "2026-12-31T23:44:00.000Z",
+        "end": "2027-01-01T00:31:00.000Z"
       }
     ],
     "RTL 8": [
       {
-        "title": "Goede tijden, slechte tijden",
-        "start": "2026-12-31T15:55:00.000Z",
-        "end": "2026-12-31T16:11:00.000Z"
+        "title": "Law & order: Special victims unit",
+        "start": "2026-12-31T21:34:00.000Z",
+        "end": "2026-12-31T22:28:00.000Z"
       },
       {
-        "title": "The way home",
-        "start": "2026-12-31T16:11:00.000Z",
-        "end": "2026-12-31T16:19:00.000Z"
+        "title": "Law & order: Special victims unit",
+        "start": "2026-12-31T22:28:00.000Z",
+        "end": "2026-12-31T22:55:00.000Z"
       },
       {
-        "title": "Undercover boss",
-        "start": "2026-12-31T16:19:00.000Z",
-        "end": "2026-12-31T17:06:00.000Z"
+        "title": "De nationale Oud & Nieuw klok",
+        "start": "2026-12-31T22:55:00.000Z",
+        "end": "2026-12-31T22:56:00.000Z"
       },
       {
-        "title": "The bold and the beautiful",
-        "start": "2026-12-31T17:06:00.000Z",
-        "end": "2026-12-31T17:09:00.000Z"
+        "title": "CSI: Vegas",
+        "start": "2026-12-31T22:56:00.000Z",
+        "end": "2026-12-31T23:10:00.000Z"
       },
       {
-        "title": "The bold and the beautiful",
-        "start": "2026-12-31T17:09:00.000Z",
-        "end": "2026-12-31T17:34:00.000Z"
+        "title": "Tino Martin live in het Olympisch Stadion",
+        "start": "2026-12-31T23:10:00.000Z",
+        "end": "2026-12-31T23:23:00.000Z"
       },
       {
-        "title": "The bold and the beautiful - The beginning",
-        "start": "2026-12-31T17:34:00.000Z",
-        "end": "2026-12-31T17:38:00.000Z"
-      },
-      {
-        "title": "Christmas In the Ballroom\n                        Romantiek",
-        "start": "2026-12-31T17:38:00.000Z",
-        "end": "2026-12-31T18:02:00.000Z"
+        "title": "McLeod's daughters",
+        "start": "2026-12-31T23:23:00.000Z",
+        "end": "2026-12-31T23:46:00.000Z"
       }
     ],
     "SBS 6": [
       {
-        "title": "Droomhuis op het platteland",
-        "start": "2026-12-31T15:51:00.000Z",
-        "end": "2026-12-31T16:50:00.000Z"
+        "title": "Hart van Nederland",
+        "start": "2026-12-31T21:30:00.000Z",
+        "end": "2026-12-31T21:49:00.000Z"
+      },
+      {
+        "title": "Shownieuws",
+        "start": "2026-12-31T21:49:00.000Z",
+        "end": "2026-12-31T22:19:00.000Z"
+      },
+      {
+        "title": "De bondgenoten",
+        "start": "2026-12-31T22:19:00.000Z",
+        "end": "2026-12-31T22:27:00.000Z"
+      },
+      {
+        "title": "De bondgenoten",
+        "start": "2026-12-31T22:27:00.000Z",
+        "end": "2026-12-31T23:01:00.000Z"
+      },
+      {
+        "title": "Guido Weijers: Oudejaarsconference 2026",
+        "start": "2026-12-31T23:01:00.000Z",
+        "end": "2026-12-31T23:15:00.000Z"
+      },
+      {
+        "title": "Shownieuws",
+        "start": "2026-12-31T23:15:00.000Z",
+        "end": "2026-12-31T23:18:00.000Z"
+      },
+      {
+        "title": "Shownieuws",
+        "start": "2026-12-31T23:18:00.000Z",
+        "end": "2026-12-31T23:41:00.000Z"
       },
       {
         "title": "Hart van Nederland",
-        "start": "2026-12-31T16:50:00.000Z",
-        "end": "2026-12-31T17:05:00.000Z"
+        "start": "2026-12-31T23:41:00.000Z",
+        "end": "2026-12-31T23:42:00.000Z"
       },
       {
-        "title": "Nieuws van de dag",
-        "start": "2026-12-31T17:05:00.000Z",
-        "end": "2026-12-31T17:56:00.000Z"
-      },
-      {
-        "title": "Overtreders",
-        "start": "2026-12-31T17:56:00.000Z",
-        "end": "2026-12-31T17:57:00.000Z"
-      },
-      {
-        "title": "Overtreders",
-        "start": "2026-12-31T17:57:00.000Z",
-        "end": "2026-12-31T18:30:00.000Z"
+        "title": "Hart van Nederland",
+        "start": "2026-12-31T23:42:00.000Z",
+        "end": "2027-01-01T00:45:00.000Z"
       }
     ],
     "NET 5": [
       {
-        "title": "Mijn restaurant",
-        "start": "2026-12-31T15:47:00.000Z",
-        "end": "2026-12-31T16:47:00.000Z"
+        "title": "Harry Potter and the Deathly Hallows: Part 2\n                        Fantasy",
+        "start": "2026-12-31T19:26:00.000Z",
+        "end": "2026-12-31T22:00:00.000Z"
       },
       {
-        "title": "Lang leve de liefde XXL",
-        "start": "2026-12-31T16:47:00.000Z",
-        "end": "2026-12-31T17:08:00.000Z"
+        "title": "Seventh Son\n                        Actie",
+        "start": "2026-12-31T22:00:00.000Z",
+        "end": "2026-12-31T22:16:00.000Z"
       },
       {
-        "title": "Chef\n                        Komedie",
-        "start": "2026-12-31T17:08:00.000Z",
-        "end": "2026-12-31T17:18:00.000Z"
+        "title": "Matilda\n                        Komedie",
+        "start": "2026-12-31T22:16:00.000Z",
+        "end": "2026-12-31T22:32:00.000Z"
       },
       {
-        "title": "Lang leve de liefde XXL",
-        "start": "2026-12-31T17:18:00.000Z",
-        "end": "2026-12-31T17:49:00.000Z"
-      },
-      {
-        "title": "Single bells",
-        "start": "2026-12-31T17:49:00.000Z",
-        "end": "2026-12-31T18:23:00.000Z"
+        "title": "Miss Peregrine's Home for Peculiar Children\n                        Fantasy",
+        "start": "2026-12-31T22:32:00.000Z",
+        "end": "2027-01-01T00:01:00.000Z"
       }
     ],
     "Veronica": [
       {
-        "title": "Two and a half men",
-        "start": "2026-12-31T17:00:00.000Z",
-        "end": "2026-12-31T17:16:00.000Z"
+        "title": "Back to the Future Part II\n                        Avontuur",
+        "start": "2026-12-31T21:42:00.000Z",
+        "end": "2026-12-31T23:13:00.000Z"
       },
       {
-        "title": "Two and a half men",
-        "start": "2026-12-31T17:16:00.000Z",
-        "end": "2026-12-31T17:17:00.000Z"
+        "title": "911 crisis center",
+        "start": "2026-12-31T23:13:00.000Z",
+        "end": "2026-12-31T23:28:00.000Z"
       },
       {
-        "title": "Two and a half men",
-        "start": "2026-12-31T17:17:00.000Z",
-        "end": "2026-12-31T17:41:00.000Z"
+        "title": "Godzilla Minus One\n                        Actie",
+        "start": "2026-12-31T23:28:00.000Z",
+        "end": "2026-12-31T23:41:00.000Z"
       },
       {
-        "title": "Two and a half men",
-        "start": "2026-12-31T17:41:00.000Z",
-        "end": "2026-12-31T17:43:00.000Z"
+        "title": "911 crisis center",
+        "start": "2026-12-31T23:41:00.000Z",
+        "end": "2026-12-31T23:44:00.000Z"
       },
       {
-        "title": "Two and a half men",
-        "start": "2026-12-31T17:43:00.000Z",
-        "end": "2026-12-31T18:03:00.000Z"
+        "title": "Beetlejuice Beetlejuice\n                        Drama",
+        "start": "2026-12-31T23:44:00.000Z",
+        "end": "2027-01-01T00:01:00.000Z"
       }
     ],
     "BBC News": [
       {
-        "title": "Review 2020: The Year in Science",
-        "start": "2026-12-31T15:30:00.000Z",
-        "end": "2026-12-31T16:00:00.000Z"
+        "title": "BBC news",
+        "start": "2026-12-31T21:30:00.000Z",
+        "end": "2026-12-31T22:00:00.000Z"
       },
       {
         "title": "BBC news",
-        "start": "2026-12-31T16:00:00.000Z",
-        "end": "2026-12-31T16:30:00.000Z"
+        "start": "2026-12-31T22:00:00.000Z",
+        "end": "2026-12-31T22:30:00.000Z"
       },
       {
-        "title": "Talking Movies",
-        "start": "2026-12-31T16:30:00.000Z",
-        "end": "2026-12-31T17:00:00.000Z"
+        "title": "Talking Business",
+        "start": "2026-12-31T22:30:00.000Z",
+        "end": "2026-12-31T23:00:00.000Z"
       },
       {
         "title": "BBC news",
-        "start": "2026-12-31T17:00:00.000Z",
-        "end": "2026-12-31T17:30:00.000Z"
+        "start": "2026-12-31T23:00:00.000Z",
+        "end": "2026-12-31T23:30:00.000Z"
       },
       {
-        "title": "BBC Focus on Africa",
-        "start": "2026-12-31T17:30:00.000Z",
-        "end": "2026-12-31T18:00:00.000Z"
+        "title": "Path to the Presidency",
+        "start": "2026-12-31T23:30:00.000Z",
+        "end": "2027-01-01T00:00:00.000Z"
       }
     ],
     "CNN": [
       {
-        "title": "The Situation Room",
-        "start": "2026-12-31T15:00:00.000Z",
-        "end": "2026-12-31T16:00:00.000Z"
+        "title": "Answering Tomorrow",
+        "start": "2026-12-31T21:30:00.000Z",
+        "end": "2026-12-31T22:00:00.000Z"
       },
       {
-        "title": "One World",
-        "start": "2026-12-31T16:00:00.000Z",
-        "end": "2026-12-31T16:30:00.000Z"
+        "title": "The Lead with Jake Tapper",
+        "start": "2026-12-31T22:00:00.000Z",
+        "end": "2026-12-31T22:30:00.000Z"
       },
       {
-        "title": "The Link",
-        "start": "2026-12-31T16:30:00.000Z",
-        "end": "2026-12-31T17:00:00.000Z"
+        "title": "World Sport",
+        "start": "2026-12-31T22:30:00.000Z",
+        "end": "2026-12-31T23:00:00.000Z"
       },
       {
-        "title": "The Whole Story with Anderson Cooper",
-        "start": "2026-12-31T17:00:00.000Z",
-        "end": "2026-12-31T18:00:00.000Z"
+        "title": "New Year's Eve Live Around the World",
+        "start": "2026-12-31T23:00:00.000Z",
+        "end": "2027-01-01T00:00:00.000Z"
       }
     ]
   }
