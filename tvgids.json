@@ -1,138 +1,374 @@
 {
-  "generated": "2027-01-01T02:25:11.406Z",
+  "generated": "2027-01-01T10:00:34.150Z",
   "windowHours": 2,
   "channels": {
     "NPO 1": [
       {
         "title": "NOS Journaal",
-        "start": "2027-01-01T01:50:00.000Z",
-        "end": "2027-01-01T03:15:00.000Z"
+        "start": "2027-01-01T10:00:00.000Z",
+        "end": "2027-01-01T10:15:00.000Z"
       },
       {
-        "title": "Tijd voor MAX oudejaarsshow",
-        "start": "2027-01-01T03:15:00.000Z",
-        "end": "2027-01-01T05:40:00.000Z"
+        "title": "Nieuwjaarsconcert",
+        "start": "2027-01-01T10:15:00.000Z",
+        "end": "2027-01-01T10:20:00.000Z"
+      },
+      {
+        "title": "Narrow escapes",
+        "start": "2027-01-01T10:20:00.000Z",
+        "end": "2027-01-01T11:20:00.000Z"
+      },
+      {
+        "title": "Sterren NL top 25",
+        "start": "2027-01-01T11:20:00.000Z",
+        "end": "2027-01-01T12:00:00.000Z"
+      },
+      {
+        "title": "NOS Journaal",
+        "start": "2027-01-01T12:00:00.000Z",
+        "end": "2027-01-01T12:10:00.000Z"
       }
     ],
     "NPO 2": [
       {
-        "title": "MAX Muziekspecial",
-        "start": "2027-01-01T01:20:00.000Z",
-        "end": "2027-01-01T05:00:00.000Z"
+        "title": "Wickie de Viking",
+        "start": "2027-01-01T10:00:00.000Z",
+        "end": "2027-01-01T10:10:00.000Z"
+      },
+      {
+        "title": "Mike de ridder",
+        "start": "2027-01-01T10:10:00.000Z",
+        "end": "2027-01-01T10:15:00.000Z"
+      },
+      {
+        "title": "Zin in Zappelin",
+        "start": "2027-01-01T10:15:00.000Z",
+        "end": "2027-01-01T10:25:00.000Z"
+      },
+      {
+        "title": "Molmans",
+        "start": "2027-01-01T10:25:00.000Z",
+        "end": "2027-01-01T10:30:00.000Z"
+      },
+      {
+        "title": "Ziggy en de zootram",
+        "start": "2027-01-01T10:30:00.000Z",
+        "end": "2027-01-01T10:35:00.000Z"
+      },
+      {
+        "title": "Mojo fliptop",
+        "start": "2027-01-01T10:35:00.000Z",
+        "end": "2027-01-01T10:40:00.000Z"
+      },
+      {
+        "title": "Simon",
+        "start": "2027-01-01T10:40:00.000Z",
+        "end": "2027-01-01T10:45:00.000Z"
+      },
+      {
+        "title": "Lassie",
+        "start": "2027-01-01T10:45:00.000Z",
+        "end": "2027-01-01T10:50:00.000Z"
+      },
+      {
+        "title": "Bing",
+        "start": "2027-01-01T10:50:00.000Z",
+        "end": "2027-01-01T10:55:00.000Z"
+      },
+      {
+        "title": "Sneeuwpret",
+        "start": "2027-01-01T10:55:00.000Z",
+        "end": "2027-01-01T11:00:00.000Z"
+      },
+      {
+        "title": "Maya de Bij",
+        "start": "2027-01-01T11:00:00.000Z",
+        "end": "2027-01-01T11:10:00.000Z"
+      },
+      {
+        "title": "Coop Troep",
+        "start": "2027-01-01T11:10:00.000Z",
+        "end": "2027-01-01T11:15:00.000Z"
+      },
+      {
+        "title": "Casper en Emma",
+        "start": "2027-01-01T11:15:00.000Z",
+        "end": "2027-01-01T11:20:00.000Z"
+      },
+      {
+        "title": "Interstellar Ella",
+        "start": "2027-01-01T11:20:00.000Z",
+        "end": "2027-01-01T11:25:00.000Z"
+      },
+      {
+        "title": "Zin in Zappelin",
+        "start": "2027-01-01T11:25:00.000Z",
+        "end": "2027-01-01T11:28:00.000Z"
+      },
+      {
+        "title": "Zin in Zappelin",
+        "start": "2027-01-01T11:28:00.000Z",
+        "end": "2027-01-01T11:30:00.000Z"
+      },
+      {
+        "title": "BarnKidz",
+        "start": "2027-01-01T11:30:00.000Z",
+        "end": "2027-01-01T11:42:00.000Z"
+      },
+      {
+        "title": "Zin in Zappelin",
+        "start": "2027-01-01T11:42:00.000Z",
+        "end": "2027-01-01T11:45:00.000Z"
+      },
+      {
+        "title": "Grizzy en de lemmingen",
+        "start": "2027-01-01T11:45:00.000Z",
+        "end": "2027-01-01T11:50:00.000Z"
+      },
+      {
+        "title": "Machtige Mike",
+        "start": "2027-01-01T11:50:00.000Z",
+        "end": "2027-01-01T11:52:00.000Z"
+      },
+      {
+        "title": "Zin in Zappelin",
+        "start": "2027-01-01T11:52:00.000Z",
+        "end": "2027-01-01T11:55:00.000Z"
+      },
+      {
+        "title": "De familie Wezel",
+        "start": "2027-01-01T11:55:00.000Z",
+        "end": "2027-01-01T12:04:00.000Z"
       }
     ],
     "NPO 3": [
       {
-        "title": "Back to the 60's, 70's and 80's",
-        "start": "2027-01-01T01:50:00.000Z",
-        "end": "2027-01-01T05:00:00.000Z"
+        "title": "Rinkeldekinkel",
+        "start": "2027-01-01T08:00:00.000Z",
+        "end": "2027-01-01T11:00:00.000Z"
+      },
+      {
+        "title": "Annemiekes A-Lunch",
+        "start": "2027-01-01T11:00:00.000Z",
+        "end": "2027-01-01T11:30:00.000Z"
+      },
+      {
+        "title": "Schaatsen: NK shorttrack",
+        "start": "2027-01-01T11:30:00.000Z",
+        "end": "2027-01-01T12:15:00.000Z"
       }
     ],
     "RTL 4": [
       {
-        "title": "Teleshop 4: Tommy teleshopping",
-        "start": "2027-01-01T01:16:00.000Z",
-        "end": "2027-01-01T05:00:00.000Z"
+        "title": "Teleshop 4: Telvero",
+        "start": "2027-01-01T10:00:00.000Z",
+        "end": "2027-01-01T11:00:00.000Z"
+      },
+      {
+        "title": "Do it yourself masters",
+        "start": "2027-01-01T11:00:00.000Z",
+        "end": "2027-01-01T11:01:00.000Z"
+      },
+      {
+        "title": "Thuis aan tafel",
+        "start": "2027-01-01T11:01:00.000Z",
+        "end": "2027-01-01T11:28:00.000Z"
+      },
+      {
+        "title": "Snowmagazine",
+        "start": "2027-01-01T11:28:00.000Z",
+        "end": "2027-01-01T11:30:00.000Z"
+      },
+      {
+        "title": "Goede tijden, slechte tijden",
+        "start": "2027-01-01T11:30:00.000Z",
+        "end": "2027-01-01T11:57:00.000Z"
+      },
+      {
+        "title": "Club RondReizen",
+        "start": "2027-01-01T11:57:00.000Z",
+        "end": "2027-01-01T11:59:00.000Z"
+      },
+      {
+        "title": "The bold and the beautiful",
+        "start": "2027-01-01T11:59:00.000Z",
+        "end": "2027-01-01T12:27:00.000Z"
       }
     ],
     "RTL 5": [
       {
+        "title": "Teleshop 5: Telvero",
+        "start": "2027-01-01T09:40:00.000Z",
+        "end": "2027-01-01T11:40:00.000Z"
+      },
+      {
         "title": "Teleshop 5: Tommy teleshopping",
-        "start": "2027-01-01T01:10:00.000Z",
-        "end": "2027-01-01T04:40:00.000Z"
+        "start": "2027-01-01T11:40:00.000Z",
+        "end": "2027-01-01T11:58:00.000Z"
+      },
+      {
+        "title": "Teleshop 5: Telvero",
+        "start": "2027-01-01T11:58:00.000Z",
+        "end": "2027-01-01T13:28:00.000Z"
       }
     ],
     "RTL 7": [
       {
-        "title": "Teleshop",
-        "start": "2027-01-01T01:10:00.000Z",
-        "end": "2027-01-01T04:59:00.000Z"
+        "title": "Pawn stars",
+        "start": "2027-01-01T09:26:00.000Z",
+        "end": "2027-01-01T10:20:00.000Z"
+      },
+      {
+        "title": "Flodder",
+        "start": "2027-01-01T10:20:00.000Z",
+        "end": "2027-01-01T10:51:00.000Z"
+      },
+      {
+        "title": "Flodder",
+        "start": "2027-01-01T10:51:00.000Z",
+        "end": "2027-01-01T11:23:00.000Z"
+      },
+      {
+        "title": "Mr. Bean",
+        "start": "2027-01-01T11:23:00.000Z",
+        "end": "2027-01-01T11:53:00.000Z"
+      },
+      {
+        "title": "Mr. Bean",
+        "start": "2027-01-01T11:53:00.000Z",
+        "end": "2027-01-01T12:00:00.000Z"
+      },
+      {
+        "title": "Innoverend Nederland",
+        "start": "2027-01-01T12:00:00.000Z",
+        "end": "2027-01-01T12:25:00.000Z"
       }
     ],
     "RTL 8": [
       {
         "title": "Teleshop 8: Telvero",
-        "start": "2027-01-01T01:17:00.000Z",
-        "end": "2027-01-01T05:15:00.000Z"
+        "start": "2027-01-01T05:37:00.000Z",
+        "end": "2027-01-01T10:37:00.000Z"
+      },
+      {
+        "title": "Teleshop 8: Telvero",
+        "start": "2027-01-01T10:37:00.000Z",
+        "end": "2027-01-01T11:46:00.000Z"
+      },
+      {
+        "title": "Teleshop 8: Telvero",
+        "start": "2027-01-01T11:46:00.000Z",
+        "end": "2027-01-01T15:43:00.000Z"
       }
     ],
     "SBS 6": [
       {
-        "title": "The Streamers live in Ziggo Dome",
-        "start": "2027-01-01T02:00:00.000Z",
-        "end": "2027-01-01T03:12:00.000Z"
+        "title": "Hart van Nederland",
+        "start": "2027-01-01T10:00:00.000Z",
+        "end": "2027-01-01T10:15:00.000Z"
       },
       {
-        "title": "The winner takes it all: Mooiste liedjes van Nederland",
-        "start": "2027-01-01T03:12:00.000Z",
-        "end": "2027-01-01T05:00:00.000Z"
+        "title": "Hart van Nederland",
+        "start": "2027-01-01T10:15:00.000Z",
+        "end": "2027-01-01T10:29:00.000Z"
+      },
+      {
+        "title": "Een dag in de dierentuin",
+        "start": "2027-01-01T10:29:00.000Z",
+        "end": "2027-01-01T10:30:00.000Z"
+      },
+      {
+        "title": "Hart van Nederland",
+        "start": "2027-01-01T10:30:00.000Z",
+        "end": "2027-01-01T10:45:00.000Z"
+      },
+      {
+        "title": "Hart van Nederland",
+        "start": "2027-01-01T10:45:00.000Z",
+        "end": "2027-01-01T11:00:00.000Z"
+      },
+      {
+        "title": "Levende Steen ministries",
+        "start": "2027-01-01T11:00:00.000Z",
+        "end": "2027-01-01T11:19:00.000Z"
+      },
+      {
+        "title": "Guido Weijers: Oudejaarsconference 2026",
+        "start": "2027-01-01T11:19:00.000Z",
+        "end": "2027-01-01T11:26:00.000Z"
+      },
+      {
+        "title": "Man bijt hond",
+        "start": "2027-01-01T11:26:00.000Z",
+        "end": "2027-01-01T11:43:00.000Z"
+      },
+      {
+        "title": "Het roer om",
+        "start": "2027-01-01T11:43:00.000Z",
+        "end": "2027-01-01T12:40:00.000Z"
       }
     ],
     "NET 5": [
       {
-        "title": "Loop: Hart van Nederland",
-        "start": "2027-01-01T00:46:00.000Z",
-        "end": "2027-01-01T02:41:00.000Z"
+        "title": "Paddington in Peru\n                        Familie",
+        "start": "2027-01-01T09:29:00.000Z",
+        "end": "2027-01-01T11:32:00.000Z"
       },
       {
-        "title": "Harry Potter and the Goblet of Fire\n                        Fantasy",
-        "start": "2027-01-01T02:41:00.000Z",
-        "end": "2027-01-01T04:43:00.000Z"
+        "title": "Julie & Julia\n                        Tragikomedie",
+        "start": "2027-01-01T11:32:00.000Z",
+        "end": "2027-01-01T14:05:00.000Z"
       }
     ],
-    "Veronica": [],
+    "Veronica": [
+      {
+        "title": "Pause",
+        "start": "2027-01-01T00:41:00.000Z",
+        "end": "2027-01-01T17:00:00.000Z"
+      }
+    ],
     "BBC News": [
       {
         "title": "BBC news",
-        "start": "2027-01-01T02:00:00.000Z",
-        "end": "2027-01-01T02:30:00.000Z"
+        "start": "2027-01-01T10:00:00.000Z",
+        "end": "2027-01-01T10:30:00.000Z"
       },
       {
-        "title": "The Climate Question",
-        "start": "2027-01-01T02:30:00.000Z",
-        "end": "2027-01-01T03:00:00.000Z"
-      },
-      {
-        "title": "BBC news",
-        "start": "2027-01-01T03:00:00.000Z",
-        "end": "2027-01-01T03:30:00.000Z"
-      },
-      {
-        "title": "Path to the Presidency",
-        "start": "2027-01-01T03:30:00.000Z",
-        "end": "2027-01-01T04:00:00.000Z"
+        "title": "Talking Business",
+        "start": "2027-01-01T10:30:00.000Z",
+        "end": "2027-01-01T11:00:00.000Z"
       },
       {
         "title": "BBC news",
-        "start": "2027-01-01T04:00:00.000Z",
-        "end": "2027-01-01T04:30:00.000Z"
+        "start": "2027-01-01T11:00:00.000Z",
+        "end": "2027-01-01T11:30:00.000Z"
+      },
+      {
+        "title": "The Engineers",
+        "start": "2027-01-01T11:30:00.000Z",
+        "end": "2027-01-01T12:00:00.000Z"
+      },
+      {
+        "title": "BBC news",
+        "start": "2027-01-01T12:00:00.000Z",
+        "end": "2027-01-01T12:30:00.000Z"
       }
     ],
     "CNN": [
       {
-        "title": "World Sport",
-        "start": "2027-01-01T02:00:00.000Z",
-        "end": "2027-01-01T02:30:00.000Z"
+        "title": "CNN Newsroom",
+        "start": "2027-01-01T10:00:00.000Z",
+        "end": "2027-01-01T11:00:00.000Z"
       },
       {
-        "title": "Generation Next",
-        "start": "2027-01-01T02:30:00.000Z",
-        "end": "2027-01-01T03:00:00.000Z"
-      },
-      {
-        "title": "Inside Africa",
-        "start": "2027-01-01T03:00:00.000Z",
-        "end": "2027-01-01T03:30:00.000Z"
+        "title": "CNN This Morning Weekend",
+        "start": "2027-01-01T11:00:00.000Z",
+        "end": "2027-01-01T12:00:00.000Z"
       },
       {
         "title": "African Voices",
-        "start": "2027-01-01T03:30:00.000Z",
-        "end": "2027-01-01T04:00:00.000Z"
-      },
-      {
-        "title": "Amanpour",
-        "start": "2027-01-01T04:00:00.000Z",
-        "end": "2027-01-01T05:00:00.000Z"
+        "start": "2027-01-01T12:00:00.000Z",
+        "end": "2027-01-01T12:30:00.000Z"
       }
     ]
   }
