@@ -1,309 +1,319 @@
 {
-  "generated": "2027-01-02T12:31:46.430Z",
+  "generated": "2027-01-02T18:50:37.955Z",
   "windowHours": 2,
   "channels": {
     "NPO 1": [
       {
-        "title": "Missie MAX",
-        "start": "2027-01-02T12:15:00.000Z",
-        "end": "2027-01-02T13:00:00.000Z"
+        "title": "Het echte leven in de dierentuin",
+        "start": "2027-01-02T18:05:00.000Z",
+        "end": "2027-01-02T19:00:00.000Z"
       },
       {
-        "title": "Sterren in concert: Jan Smit live in Volendam",
-        "start": "2027-01-02T13:00:00.000Z",
-        "end": "2027-01-02T13:50:00.000Z"
+        "title": "NOS Journaal",
+        "start": "2027-01-02T19:00:00.000Z",
+        "end": "2027-01-02T19:25:00.000Z"
       },
       {
-        "title": "Op weg naar Santiago",
-        "start": "2027-01-02T13:50:00.000Z",
-        "end": "2027-01-02T14:40:00.000Z"
+        "title": "Heel Holland bakt",
+        "start": "2027-01-02T19:25:00.000Z",
+        "end": "2027-01-02T19:35:00.000Z"
+      },
+      {
+        "title": "Wie is de Mol?",
+        "start": "2027-01-02T19:35:00.000Z",
+        "end": "2027-01-02T20:25:00.000Z"
+      },
+      {
+        "title": "MAX Muziekspecial",
+        "start": "2027-01-02T20:25:00.000Z",
+        "end": "2027-01-02T20:50:00.000Z"
+      },
+      {
+        "title": "MolTalk",
+        "start": "2027-01-02T20:50:00.000Z",
+        "end": "2027-01-02T21:30:00.000Z"
       }
     ],
     "NPO 2": [
       {
-        "title": "Zappsport",
-        "start": "2027-01-02T12:25:00.000Z",
-        "end": "2027-01-02T12:35:00.000Z"
+        "title": "Hoop in de Hoep",
+        "start": "2027-01-02T18:50:00.000Z",
+        "end": "2027-01-02T18:52:00.000Z"
       },
       {
-        "title": "Peperbollen",
-        "start": "2027-01-02T12:35:00.000Z",
-        "end": "2027-01-02T12:45:00.000Z"
+        "title": "Socutera",
+        "start": "2027-01-02T18:52:00.000Z",
+        "end": "2027-01-02T18:55:00.000Z"
       },
       {
-        "title": "De achterblijvers",
-        "start": "2027-01-02T12:45:00.000Z",
-        "end": "2027-01-02T13:00:00.000Z"
+        "title": "Rail away",
+        "start": "2027-01-02T18:55:00.000Z",
+        "end": "2027-01-02T19:25:00.000Z"
       },
       {
-        "title": "Peperbollen",
-        "start": "2027-01-02T13:00:00.000Z",
-        "end": "2027-01-02T13:05:00.000Z"
+        "title": "The Queen and I",
+        "start": "2027-01-02T19:25:00.000Z",
+        "end": "2027-01-02T20:15:00.000Z"
       },
       {
-        "title": "De selectie",
-        "start": "2027-01-02T13:05:00.000Z",
-        "end": "2027-01-02T13:25:00.000Z"
+        "title": "Tijdreizigers",
+        "start": "2027-01-02T20:15:00.000Z",
+        "end": "2027-01-02T20:30:00.000Z"
       },
       {
-        "title": "Checkpoint",
-        "start": "2027-01-02T13:25:00.000Z",
-        "end": "2027-01-02T13:30:00.000Z"
-      },
-      {
-        "title": "Peperbollen",
-        "start": "2027-01-02T13:30:00.000Z",
-        "end": "2027-01-02T13:50:00.000Z"
-      },
-      {
-        "title": "Klaas kan alles winterspecial",
-        "start": "2027-01-02T13:50:00.000Z",
-        "end": "2027-01-02T13:55:00.000Z"
-      },
-      {
-        "title": "Klaas kan alles winterspecial",
-        "start": "2027-01-02T13:55:00.000Z",
-        "end": "2027-01-02T14:10:00.000Z"
-      },
-      {
-        "title": "Verborgen verhalen",
-        "start": "2027-01-02T14:10:00.000Z",
-        "end": "2027-01-02T14:30:00.000Z"
-      },
-      {
-        "title": "Zappbios: Flow\n                        Animatie",
-        "start": "2027-01-02T14:30:00.000Z",
-        "end": "2027-01-02T15:55:00.000Z"
+        "title": "Medialogica ontleedt",
+        "start": "2027-01-02T20:30:00.000Z",
+        "end": "2027-01-02T21:00:00.000Z"
       }
     ],
     "NPO 3": [
       {
-        "title": "Schaatsen: NK shorttrack",
-        "start": "2027-01-02T12:15:00.000Z",
-        "end": "2027-01-02T12:35:00.000Z"
+        "title": "Meer dan verwacht",
+        "start": "2027-01-02T18:05:00.000Z",
+        "end": "2027-01-02T18:51:00.000Z"
       },
       {
-        "title": "Studio sport live",
-        "start": "2027-01-02T12:35:00.000Z",
-        "end": "2027-01-02T13:05:00.000Z"
+        "title": "Socutera",
+        "start": "2027-01-02T18:51:00.000Z",
+        "end": "2027-01-02T19:00:00.000Z"
       },
       {
-        "title": "Schaatsen: NK shorttrack",
-        "start": "2027-01-02T13:05:00.000Z",
-        "end": "2027-01-02T13:15:00.000Z"
+        "title": "Van Kooten en De Bie: Toen werd nu",
+        "start": "2027-01-02T19:00:00.000Z",
+        "end": "2027-01-02T19:35:00.000Z"
       },
       {
-        "title": "Studio sport live",
-        "start": "2027-01-02T13:15:00.000Z",
-        "end": "2027-01-02T13:35:00.000Z"
+        "title": "The assassin",
+        "start": "2027-01-02T19:35:00.000Z",
+        "end": "2027-01-02T20:25:00.000Z"
       },
       {
-        "title": "Schaatsen: NK marathonschaatsen",
-        "start": "2027-01-02T13:35:00.000Z",
-        "end": "2027-01-02T13:55:00.000Z"
-      },
-      {
-        "title": "Van Kan tot Claudia: De traditie van de oudejaarsconference",
-        "start": "2027-01-02T13:55:00.000Z",
-        "end": "2027-01-02T14:50:00.000Z"
+        "title": "The assassin",
+        "start": "2027-01-02T20:25:00.000Z",
+        "end": "2027-01-02T21:10:00.000Z"
       }
     ],
     "RTL 4": [
       {
-        "title": "Nederlandse makelaars in Dubai",
-        "start": "2027-01-02T12:29:00.000Z",
-        "end": "2027-01-02T12:59:00.000Z"
+        "title": "RTL Nieuws",
+        "start": "2027-01-02T18:30:00.000Z",
+        "end": "2027-01-02T18:55:00.000Z"
       },
       {
-        "title": "Let's visit",
-        "start": "2027-01-02T12:59:00.000Z",
-        "end": "2027-01-02T13:29:00.000Z"
+        "title": "RTL Weer",
+        "start": "2027-01-02T18:55:00.000Z",
+        "end": "2027-01-02T19:04:00.000Z"
       },
       {
-        "title": "Cruise life",
-        "start": "2027-01-02T13:29:00.000Z",
-        "end": "2027-01-02T13:58:00.000Z"
+        "title": "Only Joling",
+        "start": "2027-01-02T19:04:00.000Z",
+        "end": "2027-01-02T19:05:00.000Z"
       },
       {
-        "title": "Nederland ontdekt",
-        "start": "2027-01-02T13:58:00.000Z",
-        "end": "2027-01-02T13:59:00.000Z"
+        "title": "Expeditie Robinson",
+        "start": "2027-01-02T19:05:00.000Z",
+        "end": "2027-01-02T20:23:00.000Z"
       },
       {
-        "title": "Op naar de top",
-        "start": "2027-01-02T13:59:00.000Z",
-        "end": "2027-01-02T14:27:00.000Z"
+        "title": "Beste kijkers",
+        "start": "2027-01-02T20:23:00.000Z",
+        "end": "2027-01-02T20:35:00.000Z"
       },
       {
-        "title": "Viva de Costas",
-        "start": "2027-01-02T14:27:00.000Z",
-        "end": "2027-01-02T14:28:00.000Z"
-      },
-      {
-        "title": "Winter wereld",
-        "start": "2027-01-02T14:28:00.000Z",
-        "end": "2027-01-02T14:56:00.000Z"
+        "title": "Casa di Beau: Het jaar van Jetten",
+        "start": "2027-01-02T20:35:00.000Z",
+        "end": "2027-01-02T21:55:00.000Z"
       }
     ],
     "RTL 5": [
       {
-        "title": "Teleshop 5: Telvero",
-        "start": "2027-01-02T11:58:00.000Z",
-        "end": "2027-01-02T12:58:00.000Z"
+        "title": "P.I. Haaglanden",
+        "start": "2027-01-02T17:48:00.000Z",
+        "end": "2027-01-02T18:59:00.000Z"
       },
       {
-        "title": "Teleshop 5: Telvero",
-        "start": "2027-01-02T12:58:00.000Z",
-        "end": "2027-01-02T13:28:00.000Z"
+        "title": "KL24/7",
+        "start": "2027-01-02T18:59:00.000Z",
+        "end": "2027-01-02T19:00:00.000Z"
       },
       {
-        "title": "Teleshop 5: Tommy teleshopping",
-        "start": "2027-01-02T13:28:00.000Z",
-        "end": "2027-01-02T14:23:00.000Z"
+        "title": "Helden van hier: De spoedafdeling",
+        "start": "2027-01-02T19:00:00.000Z",
+        "end": "2027-01-02T19:49:00.000Z"
       },
       {
-        "title": "Teleshop 5: Tommy teleshopping",
-        "start": "2027-01-02T14:23:00.000Z",
-        "end": "2027-01-02T15:34:00.000Z"
+        "title": "Helden van hier: De spoedafdeling",
+        "start": "2027-01-02T19:49:00.000Z",
+        "end": "2027-01-02T20:20:00.000Z"
+      },
+      {
+        "title": "Zeeman confronteert",
+        "start": "2027-01-02T20:20:00.000Z",
+        "end": "2027-01-02T20:42:00.000Z"
+      },
+      {
+        "title": "Politie in actie UK",
+        "start": "2027-01-02T20:42:00.000Z",
+        "end": "2027-01-02T21:30:00.000Z"
       }
     ],
     "RTL 7": [
       {
-        "title": "Mr. Bean",
-        "start": "2027-01-02T12:30:00.000Z",
-        "end": "2027-01-02T12:56:00.000Z"
+        "title": "Border Patrol USA",
+        "start": "2027-01-02T18:28:00.000Z",
+        "end": "2027-01-02T18:55:00.000Z"
       },
       {
-        "title": "Idioten op de weg",
-        "start": "2027-01-02T12:56:00.000Z",
-        "end": "2027-01-02T13:02:00.000Z"
+        "title": "Border Security: Australië",
+        "start": "2027-01-02T18:55:00.000Z",
+        "end": "2027-01-02T19:27:00.000Z"
       },
       {
-        "title": "Mr. Bean",
-        "start": "2027-01-02T13:02:00.000Z",
-        "end": "2027-01-02T13:27:00.000Z"
-      },
-      {
-        "title": "Idioten op de weg",
-        "start": "2027-01-02T13:27:00.000Z",
-        "end": "2027-01-02T13:33:00.000Z"
-      },
-      {
-        "title": "Austin Powers: International Man of Mystery\n                        Komedie",
-        "start": "2027-01-02T13:33:00.000Z",
-        "end": "2027-01-02T13:57:00.000Z"
-      },
-      {
-        "title": "Idioten op de weg",
-        "start": "2027-01-02T13:57:00.000Z",
-        "end": "2027-01-02T14:28:00.000Z"
-      },
-      {
-        "title": "Idioten op de weg",
-        "start": "2027-01-02T14:28:00.000Z",
-        "end": "2027-01-02T14:58:00.000Z"
+        "title": "Michiel de Ruyter\n                        Historisch",
+        "start": "2027-01-02T19:27:00.000Z",
+        "end": "2027-01-02T21:30:00.000Z"
       }
     ],
     "RTL 8": [
       {
-        "title": "Teleshop 8: Telvero",
-        "start": "2027-01-02T12:00:00.000Z",
-        "end": "2027-01-02T16:01:00.000Z"
+        "title": "Cruise rond de wereld",
+        "start": "2027-01-02T17:59:00.000Z",
+        "end": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "title": "America's got talent",
+        "start": "2027-01-02T19:00:00.000Z",
+        "end": "2027-01-02T20:02:00.000Z"
+      },
+      {
+        "title": "Aspe",
+        "start": "2027-01-02T20:02:00.000Z",
+        "end": "2027-01-02T20:49:00.000Z"
+      },
+      {
+        "title": "Law & order: Special victims unit",
+        "start": "2027-01-02T20:49:00.000Z",
+        "end": "2027-01-02T21:10:00.000Z"
       }
     ],
     "SBS 6": [
       {
-        "title": "Het roer om",
-        "start": "2027-01-02T11:43:00.000Z",
-        "end": "2027-01-02T12:38:00.000Z"
+        "title": "vtwonen weer verliefd op je huis",
+        "start": "2027-01-02T18:27:00.000Z",
+        "end": "2027-01-02T19:00:00.000Z"
       },
       {
         "title": "The tribute - Battle of the bands: The specials",
-        "start": "2027-01-02T12:38:00.000Z",
-        "end": "2027-01-02T12:40:00.000Z"
+        "start": "2027-01-02T19:00:00.000Z",
+        "end": "2027-01-02T19:25:00.000Z"
       },
       {
-        "title": "Look Who's Talking\n                        Komedie",
-        "start": "2027-01-02T12:40:00.000Z",
-        "end": "2027-01-02T14:04:00.000Z"
+        "title": "Postcode Loterij In de ring",
+        "start": "2027-01-02T19:25:00.000Z",
+        "end": "2027-01-02T20:26:00.000Z"
       },
       {
-        "title": "Wij verbouwen",
-        "start": "2027-01-02T14:04:00.000Z",
-        "end": "2027-01-02T14:33:00.000Z"
+        "title": "De allesweter vips",
+        "start": "2027-01-02T20:26:00.000Z",
+        "end": "2027-01-02T20:37:00.000Z"
+      },
+      {
+        "title": "De Oranjezondag",
+        "start": "2027-01-02T20:37:00.000Z",
+        "end": "2027-01-02T21:30:00.000Z"
       }
     ],
     "NET 5": [
       {
-        "title": "House rules Australië",
-        "start": "2027-01-02T11:56:00.000Z",
-        "end": "2027-01-02T12:55:00.000Z"
+        "title": "Een dag in de dierentuin",
+        "start": "2027-01-02T17:59:00.000Z",
+        "end": "2027-01-02T19:00:00.000Z"
       },
       {
-        "title": "Love it or list it New Zealand",
-        "start": "2027-01-02T12:55:00.000Z",
-        "end": "2027-01-02T13:55:00.000Z"
+        "title": "Sandokan",
+        "start": "2027-01-02T19:00:00.000Z",
+        "end": "2027-01-02T19:55:00.000Z"
       },
       {
-        "title": "Million dollar listing NY",
-        "start": "2027-01-02T13:55:00.000Z",
-        "end": "2027-01-02T14:05:00.000Z"
+        "title": "Soko Potsdam",
+        "start": "2027-01-02T19:55:00.000Z",
+        "end": "2027-01-02T20:12:00.000Z"
       },
       {
-        "title": "The Intern\n                        Komedie",
-        "start": "2027-01-02T14:05:00.000Z",
-        "end": "2027-01-02T14:55:00.000Z"
+        "title": "Sandokan",
+        "start": "2027-01-02T20:12:00.000Z",
+        "end": "2027-01-02T20:55:00.000Z"
       }
     ],
     "Veronica": [
       {
-        "title": "Pause",
-        "start": "2027-01-02T00:37:00.000Z",
-        "end": "2027-01-02T17:00:00.000Z"
+        "title": "Border security: Nieuw-Zeeland",
+        "start": "2027-01-02T18:48:00.000Z",
+        "end": "2027-01-02T19:00:00.000Z"
+      },
+      {
+        "title": "FBI",
+        "start": "2027-01-02T19:00:00.000Z",
+        "end": "2027-01-02T19:19:00.000Z"
+      },
+      {
+        "title": "The tribute - Battle of the bands: The specials",
+        "start": "2027-01-02T19:19:00.000Z",
+        "end": "2027-01-02T19:56:00.000Z"
+      },
+      {
+        "title": "CIA",
+        "start": "2027-01-02T19:56:00.000Z",
+        "end": "2027-01-02T20:46:00.000Z"
+      },
+      {
+        "title": "The grand tour",
+        "start": "2027-01-02T20:46:00.000Z",
+        "end": "2027-01-02T20:51:00.000Z"
       }
     ],
     "BBC News": [
       {
-        "title": "The travel show",
-        "start": "2027-01-02T12:30:00.000Z",
-        "end": "2027-01-02T13:00:00.000Z"
+        "title": "Focus on Africa: The Conversation",
+        "start": "2027-01-02T18:30:00.000Z",
+        "end": "2027-01-02T19:00:00.000Z"
       },
       {
         "title": "BBC news",
-        "start": "2027-01-02T13:00:00.000Z",
-        "end": "2027-01-02T13:30:00.000Z"
+        "start": "2027-01-02T19:00:00.000Z",
+        "end": "2027-01-02T19:30:00.000Z"
       },
       {
-        "title": "Tech Now",
-        "start": "2027-01-02T13:30:00.000Z",
-        "end": "2027-01-02T14:00:00.000Z"
+        "title": "TechXplore",
+        "start": "2027-01-02T19:30:00.000Z",
+        "end": "2027-01-02T20:00:00.000Z"
       },
       {
         "title": "BBC news",
-        "start": "2027-01-02T14:00:00.000Z",
-        "end": "2027-01-02T14:30:00.000Z"
+        "start": "2027-01-02T20:00:00.000Z",
+        "end": "2027-01-02T20:30:00.000Z"
       },
       {
         "title": "Clive Myrie's African adventure",
-        "start": "2027-01-02T14:30:00.000Z",
-        "end": "2027-01-02T15:00:00.000Z"
+        "start": "2027-01-02T20:30:00.000Z",
+        "end": "2027-01-02T21:00:00.000Z"
       }
     ],
     "CNN": [
       {
-        "title": "Inside Africa",
-        "start": "2027-01-02T12:30:00.000Z",
-        "end": "2027-01-02T13:00:00.000Z"
+        "title": "The Speakers Vote: A Historic Congress Begins",
+        "start": "2027-01-02T18:00:00.000Z",
+        "end": "2027-01-02T19:00:00.000Z"
       },
       {
-        "title": "Inside Politics",
-        "start": "2027-01-02T13:00:00.000Z",
-        "end": "2027-01-02T14:00:00.000Z"
+        "title": "The Speakers Vote: A Historic Congress Begins",
+        "start": "2027-01-02T19:00:00.000Z",
+        "end": "2027-01-02T20:00:00.000Z"
       },
       {
-        "title": "U.S. State of the Union Address",
-        "start": "2027-01-02T14:00:00.000Z",
-        "end": "2027-01-02T15:00:00.000Z"
+        "title": "CNN Newsroom",
+        "start": "2027-01-02T20:00:00.000Z",
+        "end": "2027-01-02T21:00:00.000Z"
       }
     ]
   }
